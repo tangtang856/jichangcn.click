@@ -1,4 +1,4 @@
-/* 全局交互脚本：移动端折叠导航与站内即时搜索（纯原生 JS，兼容 file:// 与 HTTPS） */
+/* 全局交互脚本：移动端折叠导航、首页分组切换与站内即时搜索（纯原生 JS，兼容 file:// 与 HTTPS） */
 (function () {
   var rootPrefix = document.body.getAttribute("data-root") || ".";
 
@@ -18,7 +18,25 @@
     });
   }
 
-  // 2. Global Search Modal
+  // 2. Homepage Brand Tier Tabs (if present)
+  var homeTabs = document.querySelectorAll("[data-tier-tab]");
+  var homeRows = document.querySelectorAll("[data-tier-item]");
+  if (homeTabs.length && homeRows.length) {
+    homeTabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        var tier = tab.getAttribute("data-tier-tab");
+        homeTabs.forEach(function (t) {
+          t.setAttribute("aria-pressed", String(t === tab));
+        });
+        homeRows.forEach(function (row) {
+          var tags = (row.getAttribute("data-tier-item") || "").split(",");
+          row.classList.toggle("is-hidden", tier !== "all" && tags.indexOf(tier) === -1);
+        });
+      });
+    });
+  }
+
+  // 3. Global Search Modal
   var searchBtn = document.getElementById("open-search-btn");
   var modal = document.getElementById("search-modal");
   var closeBtn = document.getElementById("close-search-btn");

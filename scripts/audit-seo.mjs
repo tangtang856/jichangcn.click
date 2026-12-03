@@ -35,10 +35,16 @@ for (const file of files) {
     }
   }
 
-  // 2. Meta description
+  // 2. Meta description & keywords (for brand pages)
   const descMatch = html.match(/<meta\s+name=["']description["']\s+content=["']([^"']*)["']/i);
   if (!descMatch || descMatch[1].trim().length < 15) {
     errors.push(`[${rel}] Missing or too short meta description`);
+  }
+  if (/^(?:airport|review)\/[^/]+\/index\.html$/.test(rel)) {
+    const kwMatch = html.match(/<meta\s+name=["']keywords["']\s+content=["']([^"']*)["']/i);
+    if (!kwMatch || kwMatch[1].trim().length < 5) {
+      errors.push(`[${rel}] Brand page missing meta keywords (TDK)`);
+    }
   }
 
   // 3. Single H1

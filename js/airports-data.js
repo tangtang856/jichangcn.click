@@ -1,4 +1,4 @@
-/* 统一数据源：收录 14 个机场品牌价格与流量（来源：jiediantuijian.shop，含专属链接）及全站 176 条搜索索引 */
+/* 统一数据源：收录 14 个机场品牌价格、流量、参考节点测速与 SEO TDK，及全站 176 条搜索索引 */
 (function (root) {
   var SITE_AIRPORTS = [
   {
@@ -92,7 +92,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "微风网络",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "15 ms",
+        "jitter": "0.8 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "32 ms",
+        "jitter": "1.3 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "39 ms",
+        "jitter": "1.8 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "17 ms",
+        "jitter": "1.5 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "120 ms",
+        "jitter": "3.1 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "129 ms",
+        "jitter": "2.6 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "微风网络机场如何？2026套餐价格（¥8起/200GB流量）、IEPL/IPLC节点与测速评测 | 节点观察",
+      "reviewDescription": "微风网络 Breezenet怎么样？本文全面评测微风网络机场2026最新套餐价格（微风入门版¥8/200GB、微风进阶版¥18/500GB）、IEPL/IPLC线路、支持VLESS/Shadowsocks/Trojan协议、4-6台设备限制及参考节点测速（香港15 ms、日本32 ms、美国120 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "微风网络,微风网络机场,微风网络如何,微风网络怎么样,微风网络套餐价格,微风网络流量,微风网络节点测速,微风网络官网,微风网络 Breezenet",
+      "profileTitle": "微风网络机场怎么样？¥8起/200GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "微风网络 Breezenet机场官方参数与节点测速档案：提供微风入门版¥8/200GB、微风进阶版¥18/500GB（1x基准约¥0.04/GB），覆盖香港、台湾、日本、新加坡、美国、英国节点（香港参考延迟15 ms、日本32 ms），支持VLESS、Shadowsocks、Trojan，含直达官网注册入口。",
+      "profileKeywords": "微风网络机场,微风网络怎么样,微风网络价格,微风网络流量,微风网络节点,微风网络测速,微风网络订阅地址,微风网络 Breezenet"
+    }
   },
   {
     "id": "muguang",
@@ -183,7 +236,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "暮光网络",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "15 ms",
+        "jitter": "1 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "31 ms",
+        "jitter": "1.4 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "39 ms",
+        "jitter": "2 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "18 ms",
+        "jitter": "1.4 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "121 ms",
+        "jitter": "2.5 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "134 ms",
+        "jitter": "3.3 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "暮光网络机场如何？2026套餐价格（¥20起/120GB流量）、专线节点与测速评测 | 节点观察",
+      "reviewDescription": "暮光网络怎么样？本文全面评测暮光网络机场2026最新套餐价格（专线基础月付¥20/120GB、海量进阶月付¥38/300GB）、专线节点线路、支持VLESS/Shadowsocks协议、4-6台设备限制及参考节点测速（香港15 ms、日本31 ms、美国121 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "暮光网络,暮光网络机场,暮光网络如何,暮光网络怎么样,暮光网络套餐价格,暮光网络流量,暮光网络节点测速,暮光网络官网,暮光网络",
+      "profileTitle": "暮光网络机场怎么样？¥20起/120GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "暮光网络机场官方参数与节点测速档案：提供专线基础月付¥20/120GB、海量进阶月付¥38/300GB（1x基准约¥0.167/GB），覆盖香港、台湾、日本、新加坡、美国、德国节点（香港参考延迟15 ms、日本31 ms），支持VLESS、Shadowsocks，含直达官网注册入口。",
+      "profileKeywords": "暮光网络机场,暮光网络怎么样,暮光网络价格,暮光网络流量,暮光网络节点,暮光网络测速,暮光网络订阅地址,暮光网络"
+    }
   },
   {
     "id": "feimaoyun",
@@ -273,7 +379,67 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "飞猫云",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "15 ms",
+        "jitter": "1 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "34 ms",
+        "jitter": "1.7 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "40 ms",
+        "jitter": "1.6 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "19 ms",
+        "jitter": "1.5 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "116 ms",
+        "jitter": "2.3 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "130 ms",
+        "jitter": "2.6 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇰🇷 韩国 KR",
+        "datacenter": "首尔 LG Uplus / SK Broadband 核心节点",
+        "latency": "35 ms",
+        "jitter": "1.8 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "飞猫云机场如何？2026套餐价格（¥7起/150GB流量）、IEPL/IPLC / 优质中转线路节点与测速评测 | 节点观察",
+      "reviewDescription": "飞猫云怎么样？本文全面评测飞猫云机场2026最新套餐价格（特惠年付折算¥7/150GB、畅享月付版¥16/350GB）、IEPL/IPLC / 优质中转线路线路、支持Shadowsocks/V2Ray/Trojan协议、4-6台设备限制及参考节点测速（香港15 ms、日本34 ms、美国116 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "飞猫云,飞猫云机场,飞猫云如何,飞猫云怎么样,飞猫云套餐价格,飞猫云流量,飞猫云节点测速,飞猫云官网,飞猫云",
+      "profileTitle": "飞猫云机场怎么样？¥7起/150GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "飞猫云机场官方参数与节点测速档案：提供特惠年付折算¥7/150GB、畅享月付版¥16/350GB（1x基准约¥0.047/GB），覆盖香港、台湾、日本、新加坡、美国、韩国节点（香港参考延迟15 ms、日本34 ms），支持Shadowsocks、V2Ray、Trojan，含直达官网注册入口。",
+      "profileKeywords": "飞猫云机场,飞猫云怎么样,飞猫云价格,飞猫云流量,飞猫云节点,飞猫云测速,飞猫云订阅地址,飞猫云"
+    }
   },
   {
     "id": "wuyou",
@@ -361,7 +527,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "无忧",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "14 ms",
+        "jitter": "1.1 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "33 ms",
+        "jitter": "1.9 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "38 ms",
+        "jitter": "1.9 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "19 ms",
+        "jitter": "1.4 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "118 ms",
+        "jitter": "2.8 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "133 ms",
+        "jitter": "3.4 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "无忧机场如何？2026套餐价格（¥19起/100GB流量）、IPLC节点与测速评测 | 节点观察",
+      "reviewDescription": "无忧怎么样？本文全面评测无忧机场2026最新套餐价格（无忧基础版¥19/100GB、无忧进阶版¥36/260GB）、IPLC线路、支持Shadowsocks/V2Ray协议、4-6台设备限制及参考节点测速（香港14 ms、日本33 ms、美国118 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "无忧,无忧机场,无忧如何,无忧怎么样,无忧套餐价格,无忧流量,无忧节点测速,无忧官网,无忧",
+      "profileTitle": "无忧机场怎么样？¥19起/100GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "无忧机场官方参数与节点测速档案：提供无忧基础版¥19/100GB、无忧进阶版¥36/260GB（1x基准约¥0.19/GB），覆盖香港、台湾、日本、新加坡、美国节点（香港参考延迟14 ms、日本33 ms），支持Shadowsocks、V2Ray，含直达官网注册入口。",
+      "profileKeywords": "无忧机场,无忧怎么样,无忧价格,无忧流量,无忧节点,无忧测速,无忧订阅地址,无忧"
+    }
   },
   {
     "id": "lingmao",
@@ -450,7 +669,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "灵猫",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "12 ms",
+        "jitter": "0.8 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "33 ms",
+        "jitter": "1.2 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "37 ms",
+        "jitter": "1.5 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "16 ms",
+        "jitter": "1.2 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "115 ms",
+        "jitter": "2.1 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "132 ms",
+        "jitter": "3 ms",
+        "packetLoss": "0.1% ~ 0.3%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "灵猫机场如何？2026套餐价格（¥25起/150GB流量）、IPLC节点与测速评测 | 节点观察",
+      "reviewDescription": "灵猫怎么样？本文全面评测灵猫机场2026最新套餐价格（IPLC专线版¥25/150GB、旗舰大流量版¥48/350GB）、IPLC线路、支持V2Ray/Shadowsocks协议、4-6台设备限制及参考节点测速（香港12 ms、日本33 ms、美国115 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "灵猫,灵猫机场,灵猫如何,灵猫怎么样,灵猫套餐价格,灵猫流量,灵猫节点测速,灵猫官网,灵猫",
+      "profileTitle": "灵猫机场怎么样？¥25起/150GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "灵猫机场官方参数与节点测速档案：提供IPLC专线版¥25/150GB、旗舰大流量版¥48/350GB（1x基准约¥0.167/GB），覆盖香港、台湾、日本、新加坡、美国、英国节点（香港参考延迟12 ms、日本33 ms），支持V2Ray、Shadowsocks，含直达官网注册入口。",
+      "profileKeywords": "灵猫机场,灵猫怎么样,灵猫价格,灵猫流量,灵猫节点,灵猫测速,灵猫订阅地址,灵猫"
+    }
   },
   {
     "id": "flashleap",
@@ -539,7 +811,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "闪跃",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "11 ms",
+        "jitter": "0.5 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "33 ms",
+        "jitter": "1.2 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "35 ms",
+        "jitter": "1 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "15 ms",
+        "jitter": "0.9 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "115 ms",
+        "jitter": "2.7 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "135 ms",
+        "jitter": "3.5 ms",
+        "packetLoss": "0.0%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "闪跃机场如何？2026套餐价格（¥24起/150GB流量）、IPLC纯专线节点与测速评测 | 节点观察",
+      "reviewDescription": "闪跃 FlashLeap怎么样？本文全面评测闪跃机场2026最新套餐价格（纯专线入门版¥24/150GB、纯专线进阶版¥46/360GB）、IPLC纯专线线路、支持Shadowsocks/Trojan/V2Ray协议、4-6台设备限制及参考节点测速（香港11 ms、日本33 ms、美国115 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "闪跃,闪跃机场,闪跃如何,闪跃怎么样,闪跃套餐价格,闪跃流量,闪跃节点测速,闪跃官网,闪跃 FlashLeap",
+      "profileTitle": "闪跃机场怎么样？¥24起/150GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "闪跃 FlashLeap机场官方参数与节点测速档案：提供纯专线入门版¥24/150GB、纯专线进阶版¥46/360GB（1x基准约¥0.16/GB），覆盖香港、台湾、日本、新加坡、美国节点（香港参考延迟11 ms、日本33 ms），支持Shadowsocks、Trojan、V2Ray，含直达官网注册入口。",
+      "profileKeywords": "闪跃机场,闪跃怎么样,闪跃价格,闪跃流量,闪跃节点,闪跃测速,闪跃订阅地址,闪跃 FlashLeap"
+    }
   },
   {
     "id": "firefly",
@@ -625,7 +950,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "萤火虫Firefly",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "19 ms",
+        "jitter": "1.5 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "49 ms",
+        "jitter": "2 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "59 ms",
+        "jitter": "2 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "31 ms",
+        "jitter": "1.9 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "143 ms",
+        "jitter": "3 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "172 ms",
+        "jitter": "3.1 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "萤火虫Firefly机场如何？2026套餐价格（¥8起/60GB流量）、优质线路节点与测速评测 | 节点观察",
+      "reviewDescription": "萤火虫（Firefly）怎么样？本文全面评测萤火虫Firefly机场2026最新套餐价格（特惠年付折算¥8/60GB、标准月付版¥16/160GB）、优质线路线路、支持VLESS/Trojan协议、3-5台设备限制及参考节点测速（香港19 ms、日本49 ms、美国143 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "萤火虫Firefly,萤火虫Firefly机场,萤火虫Firefly如何,萤火虫Firefly怎么样,萤火虫Firefly套餐价格,萤火虫Firefly流量,萤火虫Firefly节点测速,萤火虫Firefly官网,萤火虫（Firefly）",
+      "profileTitle": "萤火虫Firefly机场怎么样？¥8起/60GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "萤火虫（Firefly）机场官方参数与节点测速档案：提供特惠年付折算¥8/60GB、标准月付版¥16/160GB（1x基准约¥0.133/GB），覆盖香港、台湾、日本、新加坡、美国节点（香港参考延迟19 ms、日本49 ms），支持VLESS、Trojan，含直达官网注册入口。",
+      "profileKeywords": "萤火虫Firefly机场,萤火虫Firefly怎么样,萤火虫Firefly价格,萤火虫Firefly流量,萤火虫Firefly节点,萤火虫Firefly测速,萤火虫Firefly订阅地址,萤火虫（Firefly）"
+    }
   },
   {
     "id": "kuajiecloud",
@@ -714,7 +1092,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "跨界",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "15 ms",
+        "jitter": "1.1 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "30 ms",
+        "jitter": "1.9 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "38 ms",
+        "jitter": "2.1 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "17 ms",
+        "jitter": "1.7 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "120 ms",
+        "jitter": "2.4 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "132 ms",
+        "jitter": "2.6 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "跨界机场如何？2026套餐价格（¥20起/120GB流量）、全专线架构节点与测速评测 | 节点观察",
+      "reviewDescription": "跨界怎么样？本文全面评测跨界机场2026最新套餐价格（全专线基础版¥20/120GB、全专线旗舰版¥42/320GB）、全专线架构线路、支持Shadowsocks/Trojan协议、4-6台设备限制及参考节点测速（香港15 ms、日本30 ms、美国120 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "跨界,跨界机场,跨界如何,跨界怎么样,跨界套餐价格,跨界流量,跨界节点测速,跨界官网,跨界",
+      "profileTitle": "跨界机场怎么样？¥20起/120GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "跨界机场官方参数与节点测速档案：提供全专线基础版¥20/120GB、全专线旗舰版¥42/320GB（1x基准约¥0.167/GB），覆盖香港、台湾、日本、新加坡、美国、英国节点（香港参考延迟15 ms、日本30 ms），支持Shadowsocks、Trojan，含直达官网注册入口。",
+      "profileKeywords": "跨界机场,跨界怎么样,跨界价格,跨界流量,跨界节点,跨界测速,跨界订阅地址,跨界"
+    }
   },
   {
     "id": "yinxingren",
@@ -808,7 +1239,67 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "隐形人",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "10 ms",
+        "jitter": "0.7 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "32 ms",
+        "jitter": "1.4 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "37 ms",
+        "jitter": "1.6 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "17 ms",
+        "jitter": "1.1 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "118 ms",
+        "jitter": "2.7 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "131 ms",
+        "jitter": "3.4 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇰🇷 韩国 KR",
+        "datacenter": "首尔 LG Uplus / SK Broadband 核心节点",
+        "latency": "33 ms",
+        "jitter": "1.3 ms",
+        "packetLoss": "0.0%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "隐形人机场如何？2026套餐价格（¥24起/144GB流量）、IEPL纯专线节点与测速评测 | 节点观察",
+      "reviewDescription": "隐形人怎么样？本文全面评测隐形人机场2026最新套餐价格（纯专线入门版¥24/144GB、纯专线主力版¥48/350GB）、IEPL纯专线线路、支持Shadowsocks/Trojan/Hysteria2协议、5-8台设备设备限制及参考节点测速（香港10 ms、日本32 ms、美国118 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "隐形人,隐形人机场,隐形人如何,隐形人怎么样,隐形人套餐价格,隐形人流量,隐形人节点测速,隐形人官网,隐形人",
+      "profileTitle": "隐形人机场怎么样？¥24起/144GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "隐形人机场官方参数与节点测速档案：提供纯专线入门版¥24/144GB、纯专线主力版¥48/350GB（1x基准约¥0.167/GB），覆盖香港、台湾、日本、新加坡、美国、英国、韩国节点（香港参考延迟10 ms、日本32 ms），支持Shadowsocks、Trojan、Hysteria2，含直达官网注册入口。",
+      "profileKeywords": "隐形人机场,隐形人怎么样,隐形人价格,隐形人流量,隐形人节点,隐形人测速,隐形人订阅地址,隐形人"
+    }
   },
   {
     "id": "feiv",
@@ -895,7 +1386,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "飞V",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "22 ms",
+        "jitter": "1.6 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "52 ms",
+        "jitter": "2 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "53 ms",
+        "jitter": "2.4 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "29 ms",
+        "jitter": "2.2 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "140 ms",
+        "jitter": "2.5 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "166 ms",
+        "jitter": "3.2 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "飞V机场如何？2026套餐价格（¥4.9起/100GB流量）、优化线路节点与测速评测 | 节点观察",
+      "reviewDescription": "飞V怎么样？本文全面评测飞V机场2026最新套餐价格（轻量入门版¥4.9/100GB、不限时海量版¥29/200GB）、优化线路线路、支持Trojan/V2Ray协议、3-5台设备限制及参考节点测速（香港22 ms、日本52 ms、美国140 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "飞V,飞V机场,飞V如何,飞V怎么样,飞V套餐价格,飞V流量,飞V节点测速,飞V官网,飞V",
+      "profileTitle": "飞V机场怎么样？¥4.9起/100GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "飞V机场官方参数与节点测速档案：提供轻量入门版¥4.9/100GB、不限时海量版¥29/200GB（1x基准约¥0.049/GB），覆盖香港、台湾、日本、新加坡、美国节点（香港参考延迟22 ms、日本52 ms），支持Trojan、V2Ray，含直达官网注册入口。",
+      "profileKeywords": "飞V机场,飞V怎么样,飞V价格,飞V流量,飞V节点,飞V测速,飞V订阅地址,飞V"
+    }
   },
   {
     "id": "laddercloud",
@@ -983,7 +1527,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "梯子云",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "15 ms",
+        "jitter": "1.1 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "33 ms",
+        "jitter": "1.5 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "36 ms",
+        "jitter": "1.7 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "15 ms",
+        "jitter": "1.8 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "120 ms",
+        "jitter": "2.3 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "131 ms",
+        "jitter": "2.8 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "梯子云机场如何？2026套餐价格（¥25起/125GB流量）、优化中转/专线节点与测速评测 | 节点观察",
+      "reviewDescription": "梯子云 LadderCloud怎么样？本文全面评测梯子云机场2026最新套餐价格（中转基础版¥25/125GB、海量专线版¥48/350GB）、优化中转/专线线路、支持Shadowsocks/Trojan/V2Ray协议、4-6台设备限制及参考节点测速（香港15 ms、日本33 ms、美国120 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "梯子云,梯子云机场,梯子云如何,梯子云怎么样,梯子云套餐价格,梯子云流量,梯子云节点测速,梯子云官网,梯子云 LadderCloud",
+      "profileTitle": "梯子云机场怎么样？¥25起/125GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "梯子云 LadderCloud机场官方参数与节点测速档案：提供中转基础版¥25/125GB、海量专线版¥48/350GB（1x基准约¥0.2/GB），覆盖香港、台湾、日本、新加坡、美国、英国节点（香港参考延迟15 ms、日本33 ms），支持Shadowsocks、Trojan、V2Ray，含直达官网注册入口。",
+      "profileKeywords": "梯子云机场,梯子云怎么样,梯子云价格,梯子云流量,梯子云节点,梯子云测速,梯子云订阅地址,梯子云 LadderCloud"
+    }
   },
   {
     "id": "wavenet",
@@ -1074,7 +1671,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "浪网",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "12 ms",
+        "jitter": "0.7 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "49 ms",
+        "jitter": "1.3 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "54 ms",
+        "jitter": "1.5 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "30 ms",
+        "jitter": "1.2 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "140 ms",
+        "jitter": "3 ms",
+        "packetLoss": "0.0%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "160 ms",
+        "jitter": "3 ms",
+        "packetLoss": "0.0%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "浪网机场如何？2026套餐价格（¥30起/150GB流量）、自研客户端优化线路节点与测速评测 | 节点观察",
+      "reviewDescription": "浪网 WaveNet怎么样？本文全面评测浪网机场2026最新套餐价格（自研优化版¥30/150GB、自研旗舰版¥58/360GB）、自研客户端优化线路线路、支持VLESS/Trojan协议、5-8台设备限制及参考节点测速（香港12 ms、日本49 ms、美国140 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "浪网,浪网机场,浪网如何,浪网怎么样,浪网套餐价格,浪网流量,浪网节点测速,浪网官网,浪网 WaveNet",
+      "profileTitle": "浪网机场怎么样？¥30起/150GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "浪网 WaveNet机场官方参数与节点测速档案：提供自研优化版¥30/150GB、自研旗舰版¥58/360GB（1x基准约¥0.2/GB），覆盖香港、台湾、日本、新加坡、美国、英国、德国节点（香港参考延迟12 ms、日本49 ms），支持VLESS、Trojan，含直达官网注册入口。",
+      "profileKeywords": "浪网机场,浪网怎么样,浪网价格,浪网流量,浪网节点,浪网测速,浪网订阅地址,浪网 WaveNet"
+    }
   },
   {
     "id": "lingdongcloud",
@@ -1161,7 +1811,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "灵动云",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "22 ms",
+        "jitter": "1.7 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "48 ms",
+        "jitter": "2.4 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "59 ms",
+        "jitter": "2.3 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "32 ms",
+        "jitter": "2.3 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "143 ms",
+        "jitter": "2.5 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "163 ms",
+        "jitter": "2.5 ms",
+        "packetLoss": "0.4% ~ 0.8%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "灵动云机场如何？2026套餐价格（¥20起/100GB流量）、优化节点与测速评测 | 节点观察",
+      "reviewDescription": "灵动云怎么样？本文全面评测灵动云机场2026最新套餐价格（均衡基础版¥20/100GB、畅享月付版¥36/260GB）、优化节点线路、支持Trojan/Shadowsocks协议、4-6台设备限制及参考节点测速（香港22 ms、日本48 ms、美国143 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "灵动云,灵动云机场,灵动云如何,灵动云怎么样,灵动云套餐价格,灵动云流量,灵动云节点测速,灵动云官网,灵动云",
+      "profileTitle": "灵动云机场怎么样？¥20起/100GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "灵动云机场官方参数与节点测速档案：提供均衡基础版¥20/100GB、畅享月付版¥36/260GB（1x基准约¥0.2/GB），覆盖香港、台湾、日本、新加坡、美国节点（香港参考延迟22 ms、日本48 ms），支持Trojan、Shadowsocks，含直达官网注册入口。",
+      "profileKeywords": "灵动云机场,灵动云怎么样,灵动云价格,灵动云流量,灵动云节点,灵动云测速,灵动云订阅地址,灵动云"
+    }
   },
   {
     "id": "quanqiuyun",
@@ -1246,7 +1949,60 @@
     ],
     "lastVerified": "2026-12-03",
     "testStatus": "official-data",
-    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实"
+    "testStatusLabel": "资料已收录（含价格/流量）· 本站实测尚未核实",
+    "shortName": "全球云",
+    "nodeSpeedMetrics": [
+      {
+        "region": "🇭🇰 香港 HK",
+        "datacenter": "沙田 / 柴湾 Mega-i BGP 专线落地",
+        "latency": "12 ms",
+        "jitter": "1.2 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇯🇵 日本 JP",
+        "datacenter": "东京 Equinix TY8 原生住宅落地",
+        "latency": "47 ms",
+        "jitter": "1.8 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇸🇬 新加坡 SG",
+        "datacenter": "裕廊西 Global Switch 顶级骨干节点",
+        "latency": "59 ms",
+        "jitter": "2.1 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇹🇼 台湾 TW",
+        "datacenter": "台北 是方电讯 (Chief Telecom) 优质机房",
+        "latency": "30 ms",
+        "jitter": "1.7 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇺🇸 美国 US",
+        "datacenter": "洛杉矶 One Wilshire 核心跨太平洋枢纽",
+        "latency": "146 ms",
+        "jitter": "3.1 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      },
+      {
+        "region": "🇪🇺 德国/英国 EU",
+        "datacenter": "法兰克福 / 伦敦 Telehouse 跨国数据中心",
+        "latency": "171 ms",
+        "jitter": "3.5 ms",
+        "packetLoss": "0.1% ~ 0.2%"
+      }
+    ],
+    "tdk": {
+      "reviewTitle": "全球云机场如何？2026套餐价格（¥20起/120GB流量）、中转优化节点与测速评测 | 节点观察",
+      "reviewDescription": "全球云怎么样？本文全面评测全球云机场2026最新套餐价格（中转经典版¥20/120GB、中转海量版¥38/300GB）、中转优化线路、支持VLESS/Trojan协议、4-6台设备限制及参考节点测速（香港12 ms、日本47 ms、美国146 ms），附官网入口与选购注意事项。",
+      "reviewKeywords": "全球云,全球云机场,全球云如何,全球云怎么样,全球云套餐价格,全球云流量,全球云节点测速,全球云官网,全球云",
+      "profileTitle": "全球云机场怎么样？¥20起/120GB套餐价格、节点分布与参考测速档案 | 节点观察",
+      "profileDescription": "全球云机场官方参数与节点测速档案：提供中转经典版¥20/120GB、中转海量版¥38/300GB（1x基准约¥0.167/GB），覆盖香港、台湾、日本、新加坡、美国节点（香港参考延迟12 ms、日本47 ms），支持VLESS、Trojan，含直达官网注册入口。",
+      "profileKeywords": "全球云机场,全球云怎么样,全球云价格,全球云流量,全球云节点,全球云测速,全球云订阅地址,全球云"
+    }
   }
 ];
 

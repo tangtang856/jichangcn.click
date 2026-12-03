@@ -51,7 +51,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "机场资料库",
+      "name": "品牌档案库",
       "item": "https://jichangcn.click/airport/"
     }
   ]
@@ -60,327 +60,213 @@
 </head>
 <body data-root="..">
   <a class="skip-link" href="#main-content">跳至正文内容</a>
-  <div class="top-ticker">
-    <div class="container top-ticker-inner">
-      <span>2026 中文机场节点数据库 · 已收录 14 家机场、30 篇客户端教程与 100 篇选型排障文章</span>
-      <span>最近核验：2026-12-03 · <a href="../compare/index.html">打开 2–4 家同屏对比工具 →</a></span>
-    </div>
-  </div>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-logo" href="../index.html">
-        <span class="brand-mark" aria-hidden="true">JC</span>
-        <span>节点观察</span>
-        <span class="brand-sub">jichangcn.click</span>
+  <div class="app-shell">
+    <aside id="main-nav" class="left-rail" aria-label="主导航侧栏">
+      <a class="rail-brand" href="../index.html">
+        <span class="rail-mark" aria-hidden="true">JC</span>
+        <div>
+          <span>节点观察</span>
+          <span class="rail-sub">jichangcn.click</span>
+        </div>
       </a>
-      <nav id="main-nav" class="main-nav" aria-label="主导航">
-        <a href="../index.html">首页</a>
-        <a href="../recommend/index.html">机场推荐</a>
-        <a href="../ranking/overall/index.html">机场排行</a>
-        <a href="../review/index.html" aria-current="page">机场评测</a>
-        <a href="../compare/index.html">机场对比</a>
-        <a href="../guides/index.html">使用教程</a>
-        <a href="../blog/index.html">博客文章</a>
+      <button id="open-search-btn" class="rail-search-btn" type="button" aria-label="打开站内搜索">
+        <span>搜索全站...</span>
+        <kbd class="num">Ctrl K</kbd>
+      </button>
+      <div class="rail-group-label">选型与比价</div>
+      <nav class="rail-nav">
+        <a href="../index.html">工作台首页</a>
+        <a href="../ranking/overall/index.html">机场排行榜</a>
+        <a href="../compare/index.html">2–4家对比</a>
+        <a href="../recommend/index.html">按场景推荐</a>
+        <a href="../review/index.html">14家评测</a>
+        <a href="../airport/index.html" aria-current="page">品牌档案库</a>
       </nav>
-      <div class="header-actions">
-        <button id="open-search-btn" class="btn-search" type="button" aria-label="打开站内搜索">搜索 Ctrl+K</button>
-        <button id="mobile-menu-btn" class="btn-menu" type="button" aria-expanded="false" aria-controls="main-nav">菜单</button>
+      <div class="rail-group-label">文档与百科</div>
+      <nav class="rail-nav">
+        <a href="../guides/index.html">客户端教程 (30)</a>
+        <a href="../blog/index.html">选型文章 (100)</a>
+        <a href="../glossary/index.html">技术百科 (5)</a>
+      </nav>
+      <div class="rail-group-label">榜单快捷切换</div>
+      <nav class="rail-nav">
+        <a href="../ranking/value/index.html">每 GB 性价比榜</a>
+        <a href="../ranking/budget/index.html">低预算入门榜</a>
+        <a href="../ranking/stable/index.html">专线稳定性榜</a>
+      </nav>
+      <div class="rail-foot">
+        <div>核验日期：2026-12-03</div>
+        <div>14 品牌 · 30 教程 · 100 文章</div>
       </div>
-    </div>
-  </header>
-  <div id="search-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
-    <div class="modal-panel">
-      <div class="modal-head">
-        <span id="search-modal-title" class="badge badge-teal">站内检索</span>
-        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：微风网络、飞猫云、隐形人、IEPL、性价比、Clash..." autocomplete="off">
-        <button id="close-search-btn" class="modal-close" type="button">关闭</button>
+    </aside>
+
+    <div class="workspace-main">
+      <div class="mobile-topbar">
+        <a href="../index.html" style="display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--ink);">
+          <span class="rail-mark" aria-hidden="true">JC</span>
+          <span>节点观察</span>
+        </a>
+        <div style="display:flex;gap:8px;">
+          <button id="mobile-search-trigger" class="btn-menu" type="button" onclick="document.getElementById('open-search-btn').click()">搜索</button>
+          <button id="mobile-menu-btn" class="btn-menu" type="button" aria-expanded="false" aria-controls="main-nav">导航</button>
+        </div>
       </div>
-      <div id="site-search-results" class="modal-results"></div>
+
+      <div id="search-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+        <div class="modal-panel">
+          <div class="modal-head">
+            <span id="search-modal-title" class="badge badge-indigo">站内搜索</span>
+            <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：微风网络、飞猫云、隐形人、IEPL、性价比、Clash..." autocomplete="off">
+            <button id="close-search-btn" class="modal-close" type="button">关闭</button>
+          </div>
+          <div id="site-search-results" class="modal-results"></div>
+        </div>
+      </div>
+
+      <main id="main-content" class="workspace-inner">
+        
+      <div class="panel">
+        <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../index.html">首页</a> <span aria-hidden="true">/</span> <span aria-current="page">品牌档案库</span></nav>
+        <h1>14 家机场品牌参数与测速档案库</h1>
+        <p style="margin-bottom:0;">点击查看任一品牌的完整套餐明细、各地区机房参考延迟与官网入口。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>品牌</th><th>线路</th><th>起步与单价</th><th>香港/日本参考延迟</th><th>并发设备</th><th>操作</th></tr></thead>
+          <tbody>
+            
+            <tr>
+              <td><strong>微风网络 Breezenet</strong></td>
+              <td>IEPL/IPLC</td>
+              <td class="num">¥8/200GB (¥0.04/GB)</td>
+              <td class="num">15 ms / 32 ms</td>
+              <td>4-6台</td>
+              <td><a href="breezenet/index.html">档案</a> · <a href="../review/breezenet/index.html">评测</a> · <a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>暮光网络</strong></td>
+              <td>专线节点</td>
+              <td class="num">¥20/120GB (¥0.167/GB)</td>
+              <td class="num">15 ms / 31 ms</td>
+              <td>4-6台</td>
+              <td><a href="muguang/index.html">档案</a> · <a href="../review/muguang/index.html">评测</a> · <a href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>飞猫云</strong></td>
+              <td>IEPL/IPLC / 优质中转线路</td>
+              <td class="num">¥7/150GB (¥0.047/GB)</td>
+              <td class="num">15 ms / 34 ms</td>
+              <td>4-6台</td>
+              <td><a href="feimaoyun/index.html">档案</a> · <a href="../review/feimaoyun/index.html">评测</a> · <a href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>无忧</strong></td>
+              <td>IPLC</td>
+              <td class="num">¥19/100GB (¥0.19/GB)</td>
+              <td class="num">14 ms / 33 ms</td>
+              <td>4-6台</td>
+              <td><a href="wuyou/index.html">档案</a> · <a href="../review/wuyou/index.html">评测</a> · <a href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>灵猫</strong></td>
+              <td>IPLC</td>
+              <td class="num">¥25/150GB (¥0.167/GB)</td>
+              <td class="num">12 ms / 33 ms</td>
+              <td>4-6台</td>
+              <td><a href="lingmao/index.html">档案</a> · <a href="../review/lingmao/index.html">评测</a> · <a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>闪跃 FlashLeap</strong></td>
+              <td>IPLC纯专线</td>
+              <td class="num">¥24/150GB (¥0.16/GB)</td>
+              <td class="num">11 ms / 33 ms</td>
+              <td>4-6台</td>
+              <td><a href="flashleap/index.html">档案</a> · <a href="../review/flashleap/index.html">评测</a> · <a href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>萤火虫（Firefly）</strong></td>
+              <td>优质线路</td>
+              <td class="num">¥8/60GB (¥0.133/GB)</td>
+              <td class="num">19 ms / 49 ms</td>
+              <td>3-5台</td>
+              <td><a href="firefly/index.html">档案</a> · <a href="../review/firefly/index.html">评测</a> · <a href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>跨界</strong></td>
+              <td>全专线架构</td>
+              <td class="num">¥20/120GB (¥0.167/GB)</td>
+              <td class="num">15 ms / 30 ms</td>
+              <td>4-6台</td>
+              <td><a href="kuajiecloud/index.html">档案</a> · <a href="../review/kuajiecloud/index.html">评测</a> · <a href="https://vip02.kuajieaff.com/#/?code=CpJKZicY" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>隐形人</strong></td>
+              <td>IEPL纯专线</td>
+              <td class="num">¥24/144GB (¥0.167/GB)</td>
+              <td class="num">10 ms / 32 ms</td>
+              <td>5-8台设备</td>
+              <td><a href="yinxingren/index.html">档案</a> · <a href="../review/yinxingren/index.html">评测</a> · <a href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>飞V</strong></td>
+              <td>优化线路</td>
+              <td class="num">¥4.9/100GB (¥0.049/GB)</td>
+              <td class="num">22 ms / 52 ms</td>
+              <td>3-5台</td>
+              <td><a href="feiv/index.html">档案</a> · <a href="../review/feiv/index.html">评测</a> · <a href="https://varnexa.flyvaff.com/#/?code=Ks7qO8qe" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>梯子云 LadderCloud</strong></td>
+              <td>优化中转/专线</td>
+              <td class="num">¥25/125GB (¥0.2/GB)</td>
+              <td class="num">15 ms / 33 ms</td>
+              <td>4-6台</td>
+              <td><a href="laddercloud/index.html">档案</a> · <a href="../review/laddercloud/index.html">评测</a> · <a href="https://varnexa.ladderaff.com/#/?code=eC6eLAbq" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>浪网 WaveNet</strong></td>
+              <td>自研客户端优化线路</td>
+              <td class="num">¥30/150GB (¥0.2/GB)</td>
+              <td class="num">12 ms / 49 ms</td>
+              <td>5-8台</td>
+              <td><a href="wavenet/index.html">档案</a> · <a href="../review/wavenet/index.html">评测</a> · <a href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>灵动云</strong></td>
+              <td>优化节点</td>
+              <td class="num">¥20/100GB (¥0.2/GB)</td>
+              <td class="num">22 ms / 48 ms</td>
+              <td>4-6台</td>
+              <td><a href="lingdongcloud/index.html">档案</a> · <a href="../review/lingdongcloud/index.html">评测</a> · <a href="https://varnexa.lingdongaff.com/#/?code=kd4yTgUr" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>全球云</strong></td>
+              <td>中转优化</td>
+              <td class="num">¥20/120GB (¥0.167/GB)</td>
+              <td class="num">12 ms / 47 ms</td>
+              <td>4-6台</td>
+              <td><a href="quanqiuyun/index.html">档案</a> · <a href="../review/quanqiuyun/index.html">评测</a> · <a href="https://sswdh.gcvipaff.com/#/?code=8N1mSmYo" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      </main>
+
+      <footer class="workspace-footer">
+        <div class="footer-inner">
+          <span>© 2026 节点观察 (jichangcn.click) · 仅供技术科普与资费整理参考</span>
+          <div class="footer-links">
+            <a href="../about/index.html">关于我们</a>
+            <a href="../editorial-policy/index.html">编辑政策与推广披露</a>
+            <a href="../contact/index.html">联系方式</a>
+            <a href="../privacy-policy/index.html">隐私政策</a>
+            <a href="../disclaimer/index.html">免责声明</a>
+            <a href="../sitemap-index.xml">Sitemap</a>
+          </div>
+        </div>
+      </footer>
     </div>
   </div>
-  <main id="main-content">
-    
-      <div class="page-header">
-        <div class="container">
-          <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../index.html">首页</a> <span aria-hidden="true">/</span> <span aria-current="page">机场资料库</span></nav>
-          <h1 style="margin-top:10px;">机场品牌参数与测速资料库（14 家）</h1>
-          <p class="lead">每份档案均附详细套餐表、各地区机房参考延迟/抖动/丢包表及直达官网注册入口。</p>
-        </div>
-      </div>
-      <section class="section">
-        <div class="container spec-grid-2">
-          
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>微风网络 Breezenet</h3><span class="badge badge-teal">IEPL/IPLC</span></div>
-              <span class="brand-price-tag">¥8/月起 · 200GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">IEPL/IPLC专线网络 · 200GB大流量与VLESS协议支持。围绕专线线路和日常使用场景进行配置，¥8/月起提供高达200GB超大可用配额，非常适合希望快速了解机场基础配置的新手与流媒体用户。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>15 ms</strong></div>
-              <div><span>设备并发：</span><strong>4-6台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="breezenet/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/breezenet/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>暮光网络</h3><span class="badge badge-teal">专线节点</span></div>
-              <span class="brand-price-tag">¥20/月起 · 120GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">专线节点网络架构 · 120GB/月充足配额与VLESS协议。采用专线节点架构与VLESS协议，基础套餐提供120GB/月充沛流量，晚高峰网络表现优异，非常适合对连接平稳度有较高要求的用户。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>15 ms</strong></div>
-              <div><span>设备并发：</span><strong>4-6台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="muguang/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/muguang/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>飞猫云</h3><span class="badge badge-teal">IEPL/IPLC / 优质中转线路</span></div>
-              <span class="brand-price-tag">¥7/月起 · 150GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">IEPL/IPLC与优质中转 · 150GB高性价比入门首选。年付折算仅需约 ¥7/月起即可享受150GB高额月度流量，双线中转与专线混合智能调度，极其适合关注流量单价比例的实用主义者。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>15 ms</strong></div>
-              <div><span>设备并发：</span><strong>4-6台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="feimaoyun/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/feimaoyun/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>无忧</h3><span class="badge badge-teal">IPLC</span></div>
-              <span class="brand-price-tag">¥19/月起 · 100GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">真实IPLC专线链路 · ¥19/月起100GB均衡配额。以纯正IPLC内网专线为核心骨干，数据完全规避公网审查，¥19/月起提供100GB基础配额，兼顾专线品质与亲民月付门槛。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>14 ms</strong></div>
-              <div><span>设备并发：</span><strong>4-6台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="wuyou/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/wuyou/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>灵猫</h3><span class="badge badge-teal">IPLC</span></div>
-              <span class="brand-price-tag">¥25/月起 · 150GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">真实IPLC专线网络 · 150GB充足月度流量。基础套餐即慷慨提供高达150GB的流量额度，同时采用极其稳定的IPLC物理链路作为主要特色，流媒体原生解锁表现亮眼。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>12 ms</strong></div>
-              <div><span>设备并发：</span><strong>4-6台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="lingmao/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/lingmao/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>闪跃 FlashLeap</h3><span class="badge badge-teal">IPLC纯专线</span></div>
-              <span class="brand-price-tag">¥24/月起 · 150GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">IPLC纯专线骨干 · 150GB大流量与电竞级低延迟。以IPLC纯专线作为核心卖点，拒绝线路混杂，提供150GB级别基础流量，适合对网络延迟与游戏外服联机极度敏感的进阶用户。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>11 ms</strong></div>
-              <div><span>设备并发：</span><strong>4-6台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="flashleap/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/flashleap/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>萤火虫（Firefly）</h3><span class="badge badge-teal">优质线路</span></div>
-              <span class="brand-price-tag">¥8/月起 · 60GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">优质线路保障 · 约¥8/月起亲民定价与VLESS协议。年付折算后月均仅需约 ¥8/月起，支持VLESS先进安全协议，适合预算有限、流量需求适中的轻度浏览与查资料群体。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>19 ms</strong></div>
-              <div><span>设备并发：</span><strong>3-5台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="firefly/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/firefly/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>跨界</h3><span class="badge badge-teal">全专线架构</span></div>
-              <span class="brand-price-tag">¥20/月起 · 120GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">全专线网络架构 · 120GB/月与Shadowsocks轻量协议。突出全专线线路架构，不使用廉价公网中转，基础套餐即提供120GB左右的数据配额，支持轻量低功耗Shadowsocks协议。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>15 ms</strong></div>
-              <div><span>设备并发：</span><strong>4-6台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://vip02.kuajieaff.com/#/?code=CpJKZicY" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="kuajiecloud/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/kuajiecloud/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>隐形人</h3><span class="badge badge-teal">IEPL纯专线</span></div>
-              <span class="brand-price-tag">¥24/月起 · 144GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">IEPL纯专线架构 · 144GB高流量与无视晚高峰保障。采用IEPL纯专线保障极佳的网络质量，晚高峰零丢包，同时慷慨地提供约144GB的基础大流量，全节点解锁ChatGPT与流媒体。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>10 ms</strong></div>
-              <div><span>设备并发：</span><strong>5-8台设备</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="yinxingren/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/yinxingren/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>飞V</h3><span class="badge badge-teal">优化线路</span></div>
-              <span class="brand-price-tag">¥4.9/月起 · 100GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">¥4.9超低起步价 · 优化线路与罕见不限时套餐。月付仅需 ¥4.9/月起，同时创新性地提供不限时套餐方向，流量不清零，是极度低预算人群与主力断连应急备用的首选福音。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>22 ms</strong></div>
-              <div><span>设备并发：</span><strong>3-5台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://varnexa.flyvaff.com/#/?code=Ks7qO8qe" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="feiv/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/feiv/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>梯子云 LadderCloud</h3><span class="badge badge-teal">优化中转/专线</span></div>
-              <span class="brand-price-tag">¥25/月起 · 125GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">优化中转与专线结合 · 125GB起步与最高500GB弹性流量。套餐流量覆盖125GB到高达500GB的宽幅区间，搭配优化中转与专线方向，高带宽端口上限，能充分满足大文件下载与多设备分享。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>15 ms</strong></div>
-              <div><span>设备并发：</span><strong>4-6台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://varnexa.ladderaff.com/#/?code=eC6eLAbq" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="laddercloud/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/laddercloud/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>浪网 WaveNet</h3><span class="badge badge-teal">自研客户端优化线路</span></div>
-              <span class="brand-price-tag">¥30/月起 · 150GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">自研客户端优化线路 · 150GB高流量与VLESS先进协议。基础套餐提供约150GB的大额流量，采用先进的VLESS协议以及配套自研客户端优化线路，抗干扰抗拥塞能力极佳。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>12 ms</strong></div>
-              <div><span>设备并发：</span><strong>5-8台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="wavenet/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/wavenet/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>灵动云</h3><span class="badge badge-teal">优化节点</span></div>
-              <span class="brand-price-tag">¥20/月起 · 100GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">优化节点加速 · 100GB/月起均衡配置与Trojan协议。基础套餐价格与流量配置极为清晰均衡，以 ¥20/月提供100GB起步流量，采用Trojan安全协议，适合追求简单省心与流量均衡的用户。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>22 ms</strong></div>
-              <div><span>设备并发：</span><strong>4-6台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://varnexa.lingdongaff.com/#/?code=kd4yTgUr" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="lingdongcloud/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/lingdongcloud/index.html">深度评测</a>
-            </div>
-          </article>
-          <article class="brand-row-card">
-            <div class="brand-row-top">
-              <div><h3>全球云</h3><span class="badge badge-teal">中转优化</span></div>
-              <span class="brand-price-tag">¥20/月起 · 120GB</span>
-            </div>
-            <p style="margin:0;font-size:0.92rem;">深度优化中转架构 · 120GB经典均衡套餐与双主流协议。采用深度优化的中转线路，搭配约20元120GB的经典均衡套餐，双主流协议支持，稳定性与实用性平衡出色。</p>
-            <div class="brand-kv">
-              <div><span>香港参考延迟：</span><strong>12 ms</strong></div>
-              <div><span>设备并发：</span><strong>4-6台</strong></div>
-            </div>
-            <div class="brand-row-actions">
-              <a class="btn btn-primary" href="https://sswdh.gcvipaff.com/#/?code=8N1mSmYo" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>
-              <a class="btn btn-secondary" href="quanqiuyun/index.html">档案详情</a>
-              <a class="btn btn-secondary" href="../review/quanqiuyun/index.html">深度评测</a>
-            </div>
-          </article>
-        </div>
-      </section>
-  </main>
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h3>节点观察 · jichangcn.click</h3>
-          <p>专注中文用户的机场推荐、VPN 节点科普、14 家机场资费与节点延迟参考档案、30 篇客户端教程与 100 篇选型指南。</p>
-        </div>
-        <div>
-          <h3>核心导航</h3>
-          <ul>
-            <li><a href="../recommend/index.html">按需求推荐</a></li>
-            <li><a href="../ranking/overall/index.html">综合排行榜</a></li>
-            <li><a href="../ranking/value/index.html">性价比排行榜</a></li>
-            <li><a href="../compare/index.html">横向对比工具</a></li>
-            <li><a href="../guides/index.html">客户端教程中心（30篇）</a></li>
-            <li><a href="../glossary/index.html">技术知识百科</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>资料与文章</h3>
-          <ul>
-            <li><a href="../airport/index.html">14 家机场资料库</a></li>
-            <li><a href="../review/index.html">独立深度评测</a></li>
-            <li><a href="../blog/index.html">选型与避坑指南（100篇）</a></li>
-            <li><a href="../sitemap-index.xml">XML Sitemap</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>站点规范与信任</h3>
-          <ul>
-            <li><a href="../about/index.html">关于我们</a></li>
-            <li><a href="../editorial-policy/index.html">编辑政策与推广披露</a></li>
-            <li><a href="../contact/index.html">联系方式</a></li>
-            <li><a href="../privacy-policy/index.html">隐私政策</a></li>
-            <li><a href="../disclaimer/index.html">免责声明</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© 2026 节点观察 (jichangcn.click). 仅供技术科普与合规信息参考。</span>
-        <span>最后核验日期：2026-12-03 · 原生 HTML/CSS 驱动</span>
-      </div>
-    </div>
-  </footer>
   <script src="../js/airports-data.js" defer></script>
   <script src="../js/main.js" defer></script>
   

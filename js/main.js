@@ -38,6 +38,7 @@
 
   // 3. Global Search Modal
   var searchBtn = document.getElementById("open-search-btn");
+  var mobileSearchBtn = document.getElementById("mobile-search-trigger");
   var modal = document.getElementById("search-modal");
   var closeBtn = document.getElementById("close-search-btn");
   var input = document.getElementById("site-search-input");
@@ -102,6 +103,9 @@
 
   if (searchBtn && modal) {
     searchBtn.addEventListener("click", openModal);
+  }
+  if (mobileSearchBtn && modal) {
+    mobileSearchBtn.addEventListener("click", openModal);
   }
   if (closeBtn) {
     closeBtn.addEventListener("click", closeModal);

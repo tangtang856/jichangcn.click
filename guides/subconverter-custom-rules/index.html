@@ -51,7 +51,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "使用教程",
+      "name": "客户端教程",
       "item": "https://jichangcn.click/guides/"
     },
     {
@@ -81,69 +81,79 @@
 </head>
 <body data-root="../..">
   <a class="skip-link" href="#main-content">跳至正文内容</a>
-  <div class="top-ticker">
-    <div class="container top-ticker-inner">
-      <span>2026 中文机场节点数据库 · 已收录 14 家机场、30 篇客户端教程与 100 篇选型排障文章</span>
-      <span>最近核验：2026-12-03 · <a href="../../compare/index.html">打开 2–4 家同屏对比工具 →</a></span>
-    </div>
-  </div>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-logo" href="../../index.html">
-        <span class="brand-mark" aria-hidden="true">JC</span>
-        <span>节点观察</span>
-        <span class="brand-sub">jichangcn.click</span>
+  <div class="app-shell">
+    <aside id="main-nav" class="left-rail" aria-label="主导航侧栏">
+      <a class="rail-brand" href="../../index.html">
+        <span class="rail-mark" aria-hidden="true">JC</span>
+        <div>
+          <span>节点观察</span>
+          <span class="rail-sub">jichangcn.click</span>
+        </div>
       </a>
-      <nav id="main-nav" class="main-nav" aria-label="主导航">
-        <a href="../../index.html">首页</a>
-        <a href="../../recommend/index.html">机场推荐</a>
-        <a href="../../ranking/overall/index.html">机场排行</a>
-        <a href="../../review/index.html">机场评测</a>
-        <a href="../../compare/index.html">机场对比</a>
-        <a href="../../guides/index.html" aria-current="page">使用教程</a>
-        <a href="../../blog/index.html">博客文章</a>
+      <button id="open-search-btn" class="rail-search-btn" type="button" aria-label="打开站内搜索">
+        <span>搜索全站...</span>
+        <kbd class="num">Ctrl K</kbd>
+      </button>
+      <div class="rail-group-label">选型与比价</div>
+      <nav class="rail-nav">
+        <a href="../../index.html">工作台首页</a>
+        <a href="../../ranking/overall/index.html">机场排行榜</a>
+        <a href="../../compare/index.html">2–4家对比</a>
+        <a href="../../recommend/index.html">按场景推荐</a>
+        <a href="../../review/index.html">14家评测</a>
+        <a href="../../airport/index.html">品牌档案库</a>
       </nav>
-      <div class="header-actions">
-        <button id="open-search-btn" class="btn-search" type="button" aria-label="打开站内搜索">搜索 Ctrl+K</button>
-        <button id="mobile-menu-btn" class="btn-menu" type="button" aria-expanded="false" aria-controls="main-nav">菜单</button>
+      <div class="rail-group-label">文档与百科</div>
+      <nav class="rail-nav">
+        <a href="../../guides/index.html" aria-current="page">客户端教程 (30)</a>
+        <a href="../../blog/index.html">选型文章 (100)</a>
+        <a href="../../glossary/index.html">技术百科 (5)</a>
+      </nav>
+      <div class="rail-group-label">榜单快捷切换</div>
+      <nav class="rail-nav">
+        <a href="../../ranking/value/index.html">每 GB 性价比榜</a>
+        <a href="../../ranking/budget/index.html">低预算入门榜</a>
+        <a href="../../ranking/stable/index.html">专线稳定性榜</a>
+      </nav>
+      <div class="rail-foot">
+        <div>核验日期：2026-12-03</div>
+        <div>14 品牌 · 30 教程 · 100 文章</div>
       </div>
-    </div>
-  </header>
-  <div id="search-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
-    <div class="modal-panel">
-      <div class="modal-head">
-        <span id="search-modal-title" class="badge badge-teal">站内检索</span>
-        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：微风网络、飞猫云、隐形人、IEPL、性价比、Clash..." autocomplete="off">
-        <button id="close-search-btn" class="modal-close" type="button">关闭</button>
-      </div>
-      <div id="site-search-results" class="modal-results"></div>
-    </div>
-  </div>
-  <main id="main-content">
-    
-      <div class="page-header">
-        <div class="container">
-          <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span> <span aria-current="page">订阅转换与自定义策略组教程</span></nav>
-          <div class="card-meta" style="margin-top:10px;"><span class="badge badge-teal">实操文档 · 规则分流</span><span>更新日期：2026-12-03</span></div>
-          <h1>订阅转换与自定义策略组教程：拆分香港、日本、美国与 AI 分组</h1>
-          <p class="lead">有些机场默认只提供一个“自动选择”大分组，导致看剧和用 ChatGPT 混在同一批乱跳 IP 的节点里。合理拆分策略组能立竿见影地提升体验。</p>
+    </aside>
+
+    <div class="workspace-main">
+      <div class="mobile-topbar">
+        <a href="../../index.html" style="display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--ink);">
+          <span class="rail-mark" aria-hidden="true">JC</span>
+          <span>节点观察</span>
+        </a>
+        <div style="display:flex;gap:8px;">
+          <button id="mobile-search-trigger" class="btn-menu" type="button" onclick="document.getElementById('open-search-btn').click()">搜索</button>
+          <button id="mobile-menu-btn" class="btn-menu" type="button" aria-expanded="false" aria-controls="main-nav">导航</button>
         </div>
       </div>
-      <div class="container guide-rail-layout">
-        <aside class="guide-rail" aria-label="教程目录导航">
-          <h3 style="font-size:0.94rem;">规则分流系列教程</h3>
-          <ul class="sidebar-links">
-            <li><a href="../clash-rules/index.html">Clash / Mihomo 分流规则教程</a></li><li><a href="../chrome-switchyomega/index.html">Chrome / Edge 浏览器配合本地端口实现精细域名分流教程</a></li><li><a href="../subconverter-custom-rules/index.html" style="font-weight:800;color:var(--ink);">订阅转换与自定义策略组教程</a></li><li><a href="../tun-vs-system-proxy/index.html">系统代理（System Proxy）与 TUN 虚拟网卡模式实操切换指南</a></li><li><a href="../fake-ip-vs-redir-host/index.html">Fake-IP 与 Redir-Host 两种 DNS 解析模式配置与排障对比</a></li><li><a href="../telegram-mtproto-socks5/index.html">Telegram 桌面端与手机端配置本地 SOCKS5 代理端口教程</a></li><li><a href="../chatgpt-client-routing/index.html">为 ChatGPT / Claude 客户端配置固定地区出站策略组教程</a></li><li><a href="../airport-migration-backup/index.html">更换新机场时如何无缝备份与迁移本地自定义分流规则</a></li>
-          </ul>
-          <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
-          <ul class="sidebar-links">
-            <li><a href="../index.html">← 返回全部 30 篇教程</a></li>
-            <li><a href="../../ranking/overall/index.html">14 家机场排行榜</a></li>
-            <li><a href="../../compare/index.html">2–4 家同屏对比</a></li>
-          </ul>
-        </aside>
-        <article class="article-body">
-          
+
+      <div id="search-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+        <div class="modal-panel">
+          <div class="modal-head">
+            <span id="search-modal-title" class="badge badge-indigo">站内搜索</span>
+            <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：微风网络、飞猫云、隐形人、IEPL、性价比、Clash..." autocomplete="off">
+            <button id="close-search-btn" class="modal-close" type="button">关闭</button>
+          </div>
+          <div id="site-search-results" class="modal-results"></div>
+        </div>
+      </div>
+
+      <main id="main-content" class="workspace-inner">
+        
+      <div class="panel">
+        <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../guides/index.html">客户端教程</a> <span aria-hidden="true">/</span> <span aria-current="page">订阅转换与自定义策略组教程</span></nav>
+        <div style="display:flex;gap:8px;margin-bottom:8px;"><span class="badge badge-indigo">规则分流</span><span style="font-size:0.84rem;color:var(--ink-muted);">教程 #19 · 更新 2026-12-03</span></div>
+        <h1>订阅转换与自定义策略组教程：拆分香港、日本、美国与 AI 分组</h1>
+        <p style="margin-bottom:0;color:var(--ink-muted);">有些机场默认只提供一个“自动选择”大分组，导致看剧和用 ChatGPT 混在同一批乱跳 IP 的节点里。合理拆分策略组能立竿见影地提升体验。</p>
+      </div>
+      <article class="panel article-prose" style="max-width:none;">
+        
       <h2 id="groups">一、推荐的三层分组结构</h2>
       <ul>
         <li><strong>日常高速组（HK / SG / TW）：</strong>用于低延迟网页搜索与常规海外办公。</li>
@@ -152,58 +162,29 @@
       </ul>
       <h2 id="safe">二、隐私安全提醒</h2>
       <p>尽量优先使用客户端内置的“规则覆写（Override/Script）”或自建本地转换后端处理订阅链接，不要随意将带有账户 Token 的订阅地址贴入来路不明的第三方公开网页转换站。</p>
-          <hr style="border:none;border-top:1px solid var(--border);margin:26px 0 18px;">
-          <div class="grid-2">
-            <a class="card" href="../terminal-git-npm-proxy/index.html"><small style="color:var(--ink-muted);">← 上一篇教程</small><strong>开发者终端 Git、npm、pip、Docker 走本地代理端口配置教程</strong></a>
-            <a class="card" href="../tun-vs-system-proxy/index.html"><small style="color:var(--ink-muted);">下一篇教程 →</small><strong>系统代理（System Proxy）与 TUN 虚拟网卡模式实操切换指南</strong></a>
+        <hr style="border:none;border-top:1px solid var(--border);margin:24px 0 16px;">
+        <div class="grid-2">
+          <a class="box box-subtle" href="../terminal-git-npm-proxy/index.html"><small style="color:var(--ink-muted);">← 上一篇教程</small><strong>开发者终端 Git、npm、pip、Docker 走本地代理端口配置教程</strong></a>
+          <a class="box box-subtle" href="../tun-vs-system-proxy/index.html"><small style="color:var(--ink-muted);">下一篇教程 →</small><strong>系统代理（System Proxy）与 TUN 虚拟网卡模式实操切换指南</strong></a>
+        </div>
+      </article>
+      </main>
+
+      <footer class="workspace-footer">
+        <div class="footer-inner">
+          <span>© 2026 节点观察 (jichangcn.click) · 仅供技术科普与资费整理参考</span>
+          <div class="footer-links">
+            <a href="../../about/index.html">关于我们</a>
+            <a href="../../editorial-policy/index.html">编辑政策与推广披露</a>
+            <a href="../../contact/index.html">联系方式</a>
+            <a href="../../privacy-policy/index.html">隐私政策</a>
+            <a href="../../disclaimer/index.html">免责声明</a>
+            <a href="../../sitemap-index.xml">Sitemap</a>
           </div>
-        </article>
-      </div>
-  </main>
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h3>节点观察 · jichangcn.click</h3>
-          <p>专注中文用户的机场推荐、VPN 节点科普、14 家机场资费与节点延迟参考档案、30 篇客户端教程与 100 篇选型指南。</p>
         </div>
-        <div>
-          <h3>核心导航</h3>
-          <ul>
-            <li><a href="../../recommend/index.html">按需求推荐</a></li>
-            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
-            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
-            <li><a href="../../compare/index.html">横向对比工具</a></li>
-            <li><a href="../../guides/index.html">客户端教程中心（30篇）</a></li>
-            <li><a href="../../glossary/index.html">技术知识百科</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>资料与文章</h3>
-          <ul>
-            <li><a href="../../airport/index.html">14 家机场资料库</a></li>
-            <li><a href="../../review/index.html">独立深度评测</a></li>
-            <li><a href="../../blog/index.html">选型与避坑指南（100篇）</a></li>
-            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>站点规范与信任</h3>
-          <ul>
-            <li><a href="../../about/index.html">关于我们</a></li>
-            <li><a href="../../editorial-policy/index.html">编辑政策与推广披露</a></li>
-            <li><a href="../../contact/index.html">联系方式</a></li>
-            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
-            <li><a href="../../disclaimer/index.html">免责声明</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© 2026 节点观察 (jichangcn.click). 仅供技术科普与合规信息参考。</span>
-        <span>最后核验日期：2026-12-03 · 原生 HTML/CSS 驱动</span>
-      </div>
+      </footer>
     </div>
-  </footer>
+  </div>
   <script src="../../js/airports-data.js" defer></script>
   <script src="../../js/main.js" defer></script>
   

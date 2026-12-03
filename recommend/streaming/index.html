@@ -81,137 +81,238 @@
 </head>
 <body data-root="../..">
   <a class="skip-link" href="#main-content">跳至正文内容</a>
-  <div class="app-shell">
-    <aside id="main-nav" class="left-rail" aria-label="主导航侧栏">
-      <a class="rail-brand" href="../../index.html">
-        <span class="rail-mark" aria-hidden="true">JC</span>
-        <div>
-          <span>节点观察</span>
-          <span class="rail-sub">jichangcn.click</span>
-        </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">JC</span>
+        <span>节点观察</span>
+        <span class="brand-sub">jichangcn.click</span>
       </a>
-      <button id="open-search-btn" class="rail-search-btn" type="button" aria-label="打开站内搜索">
-        <span>搜索全站...</span>
-        <kbd class="num">Ctrl K</kbd>
-      </button>
-      <div class="rail-group-label">选型与比价</div>
-      <nav class="rail-nav">
-        <a href="../../index.html">工作台首页</a>
-        <a href="../../ranking/overall/index.html">机场排行榜</a>
-        <a href="../../compare/index.html">2–4家对比</a>
-        <a href="../../recommend/index.html" aria-current="page">按场景推荐</a>
-        <a href="../../review/index.html">14家评测</a>
-        <a href="../../airport/index.html">品牌档案库</a>
+      <nav id="main-nav" class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+        <a href="../../recommend/index.html" aria-current="page">机场推荐</a>
+        <a href="../../ranking/overall/index.html">机场排行</a>
+        <a href="../../review/index.html">机场评测</a>
+        <a href="../../compare/index.html">机场对比</a>
+        <a href="../../guides/index.html">使用教程</a>
+        <a href="../../blog/index.html">博客文章</a>
       </nav>
-      <div class="rail-group-label">文档与百科</div>
-      <nav class="rail-nav">
-        <a href="../../guides/index.html">客户端教程 (30)</a>
-        <a href="../../blog/index.html">选型文章 (100)</a>
-        <a href="../../glossary/index.html">技术百科 (5)</a>
-      </nav>
-      <div class="rail-group-label">榜单快捷切换</div>
-      <nav class="rail-nav">
-        <a href="../../ranking/value/index.html">每 GB 性价比榜</a>
-        <a href="../../ranking/budget/index.html">低预算入门榜</a>
-        <a href="../../ranking/stable/index.html">专线稳定性榜</a>
-      </nav>
-      <div class="rail-foot">
-        <div>核验日期：2026-12-03</div>
-        <div>14 品牌 · 30 教程 · 100 文章</div>
+      <div class="header-actions">
+        <button id="open-search-btn" class="btn-search" type="button" aria-label="打开站内搜索">🔍 搜索</button>
+        <button id="mobile-menu-btn" class="btn-menu" type="button" aria-expanded="false" aria-controls="main-nav">菜单</button>
       </div>
-    </aside>
-
-    <div class="workspace-main">
-      <div class="mobile-topbar">
-        <a href="../../index.html" style="display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--ink);">
-          <span class="rail-mark" aria-hidden="true">JC</span>
-          <span>节点观察</span>
-        </a>
-        <div style="display:flex;gap:8px;">
-          <button id="mobile-search-trigger" class="btn-menu" type="button" onclick="document.getElementById('open-search-btn').click()">搜索</button>
-          <button id="mobile-menu-btn" class="btn-menu" type="button" aria-expanded="false" aria-controls="main-nav">导航</button>
-        </div>
+    </div>
+  </header>
+  <div id="search-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <span id="search-modal-title" class="badge badge-blue">站内搜索</span>
+        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：微风网络、飞猫云、隐形人、IEPL、性价比、Clash..." autocomplete="off">
+        <button id="close-search-btn" class="modal-close" type="button">关闭</button>
       </div>
-
-      <div id="search-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
-        <div class="modal-panel">
-          <div class="modal-head">
-            <span id="search-modal-title" class="badge badge-indigo">站内搜索</span>
-            <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：微风网络、飞猫云、隐形人、IEPL、性价比、Clash..." autocomplete="off">
-            <button id="close-search-btn" class="modal-close" type="button">关闭</button>
-          </div>
-          <div id="site-search-results" class="modal-results"></div>
-        </div>
-      </div>
-
-      <main id="main-content" class="workspace-inner">
-        
-      <div class="panel">
-        <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../recommend/index.html">机场推荐</a> <span aria-hidden="true">/</span> <span aria-current="page">流媒体节点选择指南</span></nav>
-        <div style="margin-bottom:10px;display:flex;gap:8px;align-items:center;"><span class="badge badge-indigo">场景推荐专题</span><span style="font-size:0.84rem;color:var(--ink-muted);">更新：2026-12-03</span></div>
-        <h1>流媒体节点选择指南：原生 IP、解锁机制与核验方法</h1>
-        <p style="margin-bottom:0;color:var(--ink-muted);">4K 流媒体每小时约消耗 5–7GB，追剧用户优先选基础流量 ≥120–200GB 的 1x 节点。</p>
-      </div>
-      <div class="panel article-prose" style="max-width:none;">
-        <h2>一、筛选候选对照表</h2>
-    <div class="table-wrap" style="margin:14px 0;">
-      <table>
-        <thead><tr><th>品牌</th><th>线路</th><th>起步与单价</th><th>香港延迟</th><th>协议</th><th>入口</th></tr></thead>
-        <tbody>
-          
-          <tr>
-            <td><strong>微风网络 Breezenet</strong></td>
-            <td>IEPL/IPLC</td>
-            <td class="num">¥8/200GB (¥0.04/GB)</td>
-            <td class="num">15 ms</td>
-            <td>VLESS / Shadowsocks / Trojan</td>
-            <td><a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a> · <a href="../../review/breezenet/index.html">评测</a></td>
-          </tr>
-          <tr>
-            <td><strong>飞猫云</strong></td>
-            <td>IEPL/IPLC / 优质中转线路</td>
-            <td class="num">¥7/150GB (¥0.047/GB)</td>
-            <td class="num">15 ms</td>
-            <td>Shadowsocks / V2Ray / Trojan</td>
-            <td><a href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a> · <a href="../../review/feimaoyun/index.html">评测</a></td>
-          </tr>
-          <tr>
-            <td><strong>梯子云 LadderCloud</strong></td>
-            <td>优化中转/专线</td>
-            <td class="num">¥25/125GB (¥0.2/GB)</td>
-            <td class="num">15 ms</td>
-            <td>Shadowsocks / Trojan / V2Ray</td>
-            <td><a href="https://varnexa.ladderaff.com/#/?code=eC6eLAbq" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a> · <a href="../../review/laddercloud/index.html">评测</a></td>
-          </tr>
-          <tr>
-            <td><strong>灵猫</strong></td>
-            <td>IPLC</td>
-            <td class="num">¥25/150GB (¥0.167/GB)</td>
-            <td class="num">12 ms</td>
-            <td>V2Ray / Shadowsocks</td>
-            <td><a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a> · <a href="../../review/lingmao/index.html">评测</a></td>
-          </tr>
-        </tbody>
-      </table>
-    </div><h2>二、选型提醒</h2><p>高倍率节点刷剧会成倍消耗配额，观看视频前务必确认节点名称倍率标识。</p><p>延伸阅读：<a href="../../compare/index.html">14 家横向对比工具</a> · <a href="../../guides/clash-rules/index.html">Clash 分流规则教程</a>。</p>
-      </div>
-      </main>
-
-      <footer class="workspace-footer">
-        <div class="footer-inner">
-          <span>© 2027 节点观察 (jichangcn.click) · 仅供技术科普与资费整理参考</span>
-          <div class="footer-links">
-            <a href="../../about/index.html">关于我们</a>
-            <a href="../../editorial-policy/index.html">编辑政策与推广披露</a>
-            <a href="../../contact/index.html">联系方式</a>
-            <a href="../../privacy-policy/index.html">隐私政策</a>
-            <a href="../../disclaimer/index.html">免责声明</a>
-            <a href="../../sitemap-index.xml">Sitemap</a>
-          </div>
-        </div>
-      </footer>
+      <div id="site-search-results" class="modal-results"></div>
     </div>
   </div>
+  <main id="main-content">
+    
+      <div class="page-header">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../recommend/index.html">机场推荐</a> <span aria-hidden="true">/</span> <span aria-current="page">流媒体节点选择指南</span></nav>
+          <div class="card-meta" style="margin-top:10px;"><span class="badge badge-blue">场景推荐专题</span><span>更新日期：2026-12-03</span></div>
+          <h1>流媒体节点选择指南：原生 IP、解锁机制与核验方法</h1>
+          <p class="lead">4K 流媒体每小时约消耗 5–7GB，追剧用户优先选基础流量 ≥120–200GB 的 1x 节点。</p>
+        </div>
+      </div>
+      <div class="container article-layout">
+        <article class="article-body"><h2>一、核心筛选候选</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>排名</th>
+          <th>品牌与设备</th>
+          <th>起步与每 GB 单价</th>
+          <th>套餐流量明细</th>
+          <th>线路与协议</th>
+          <th>参考延迟 (HK / US)</th>
+          <th>直达操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td><span class="rank-medal rank-1">#1</span></td>
+          <td>
+            <strong style="font-size:0.98rem;color:var(--ink);">微风网络 Breezenet</strong>
+            <div style="margin-top:3px;"><span class="badge badge-neutral">4-6台</span></div>
+          </td>
+          <td>
+            <div class="num" style="font-weight:800;color:var(--primary);font-size:0.98rem;">¥8/月起</div>
+            <span class="badge badge-blue num" style="margin-top:3px;">1x ≈ ¥0.04/GB</span>
+          </td>
+          <td style="max-width:250px;">微风入门版：200 GB（¥8/月付）；微风进阶版：500 GB（¥18/月付）</td>
+          <td>
+            <div style="font-weight:700;color:var(--ink);margin-bottom:4px;">IEPL/IPLC</div>
+            <div><span class="proto-pill">VLESS</span><span class="proto-pill">Shadowsocks</span><span class="proto-pill">Trojan</span></div>
+          </td>
+          <td class="num">
+            <div><span class="dot-ok"></span><strong>15 ms</strong> <small>HK</small></div>
+            <div style="color:var(--ink-muted);font-size:0.84rem;">120 ms <small>US</small></div>
+          </td>
+          <td>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <a class="btn btn-primary btn-xs" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a>
+              <a class="btn btn-secondary btn-xs" href="../../review/breezenet/index.html">评测</a>
+              <a class="btn btn-secondary btn-xs" href="../../airport/breezenet/index.html">档案</a>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="rank-medal rank-2">#2</span></td>
+          <td>
+            <strong style="font-size:0.98rem;color:var(--ink);">飞猫云</strong>
+            <div style="margin-top:3px;"><span class="badge badge-neutral">4-6台</span></div>
+          </td>
+          <td>
+            <div class="num" style="font-weight:800;color:var(--primary);font-size:0.98rem;">¥7/月起</div>
+            <span class="badge badge-blue num" style="margin-top:3px;">1x ≈ ¥0.047/GB</span>
+          </td>
+          <td style="max-width:250px;">特惠年付折算：150 GB（¥7/月付）；畅享月付版：350 GB（¥16/月付）</td>
+          <td>
+            <div style="font-weight:700;color:var(--ink);margin-bottom:4px;">IEPL/IPLC / 优质中转线路</div>
+            <div><span class="proto-pill">Shadowsocks</span><span class="proto-pill">V2Ray</span><span class="proto-pill">Trojan</span></div>
+          </td>
+          <td class="num">
+            <div><span class="dot-ok"></span><strong>15 ms</strong> <small>HK</small></div>
+            <div style="color:var(--ink-muted);font-size:0.84rem;">116 ms <small>US</small></div>
+          </td>
+          <td>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <a class="btn btn-primary btn-xs" href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a>
+              <a class="btn btn-secondary btn-xs" href="../../review/feimaoyun/index.html">评测</a>
+              <a class="btn btn-secondary btn-xs" href="../../airport/feimaoyun/index.html">档案</a>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="rank-medal rank-3">#3</span></td>
+          <td>
+            <strong style="font-size:0.98rem;color:var(--ink);">梯子云 LadderCloud</strong>
+            <div style="margin-top:3px;"><span class="badge badge-neutral">4-6台</span></div>
+          </td>
+          <td>
+            <div class="num" style="font-weight:800;color:var(--primary);font-size:0.98rem;">¥25/月起</div>
+            <span class="badge badge-blue num" style="margin-top:3px;">1x ≈ ¥0.2/GB</span>
+          </td>
+          <td style="max-width:250px;">中转基础版：125 GB（¥25/月付）；海量专线版：350 GB（¥48/月付）</td>
+          <td>
+            <div style="font-weight:700;color:var(--ink);margin-bottom:4px;">优化中转/专线</div>
+            <div><span class="proto-pill">Shadowsocks</span><span class="proto-pill">Trojan</span><span class="proto-pill">V2Ray</span></div>
+          </td>
+          <td class="num">
+            <div><span class="dot-ok"></span><strong>15 ms</strong> <small>HK</small></div>
+            <div style="color:var(--ink-muted);font-size:0.84rem;">120 ms <small>US</small></div>
+          </td>
+          <td>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <a class="btn btn-primary btn-xs" href="https://varnexa.ladderaff.com/#/?code=eC6eLAbq" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a>
+              <a class="btn btn-secondary btn-xs" href="../../review/laddercloud/index.html">评测</a>
+              <a class="btn btn-secondary btn-xs" href="../../airport/laddercloud/index.html">档案</a>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="rank-medal rank-n">#4</span></td>
+          <td>
+            <strong style="font-size:0.98rem;color:var(--ink);">灵猫</strong>
+            <div style="margin-top:3px;"><span class="badge badge-neutral">4-6台</span></div>
+          </td>
+          <td>
+            <div class="num" style="font-weight:800;color:var(--primary);font-size:0.98rem;">¥25/月起</div>
+            <span class="badge badge-blue num" style="margin-top:3px;">1x ≈ ¥0.167/GB</span>
+          </td>
+          <td style="max-width:250px;">IPLC专线版：150 GB（¥25/月付）；旗舰大流量版：350 GB（¥48/月付）</td>
+          <td>
+            <div style="font-weight:700;color:var(--ink);margin-bottom:4px;">IPLC</div>
+            <div><span class="proto-pill">V2Ray</span><span class="proto-pill">Shadowsocks</span></div>
+          </td>
+          <td class="num">
+            <div><span class="dot-ok"></span><strong>12 ms</strong> <small>HK</small></div>
+            <div style="color:var(--ink-muted);font-size:0.84rem;">115 ms <small>US</small></div>
+          </td>
+          <td>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <a class="btn btn-primary btn-xs" href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="noopener noreferrer nofollow">官网 ↗</a>
+              <a class="btn btn-secondary btn-xs" href="../../review/lingmao/index.html">评测</a>
+              <a class="btn btn-secondary btn-xs" href="../../airport/lingmao/index.html">档案</a>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div><h2 style="margin-top:22px;">二、选型提醒</h2><p>高倍率节点刷剧会成倍消耗配额，观看视频前务必确认节点名称倍率标识。</p></article>
+        <aside class="sidebar">
+          <div class="sidebar-box">
+            <h3>相关推荐与工具</h3>
+            <ul class="sidebar-links"><li><a href="../../compare/index.html">14 家对比工具</a></li><li><a href="../../recommend/index.html">返回推荐中心</a></li></ul>
+          </div>
+          <div class="sidebar-box">
+            <h3>常用榜单与教程</h3>
+            <ul class="sidebar-links">
+              <li><a href="../../ranking/overall/index.html">14 家综合排行榜</a></li>
+              <li><a href="../../ranking/value/index.html">每 GB 性价比榜</a></li>
+              <li><a href="../../compare/index.html">2–4 家同屏对比工具</a></li>
+              <li><a href="../../guides/index.html">30 篇客户端教程</a></li>
+              <li><a href="../../blog/index.html">100 篇选型文章</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>节点观察 · jichangcn.click</h3>
+          <p>专注中文用户的机场推荐、梯子推荐、14 家主流机场资费与参考节点测速档案、30 篇客户端教程与 100 篇选型排障文章。</p>
+        </div>
+        <div>
+          <h3>选型与榜单</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">按场景推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">14 家综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">每 GB 性价比榜</a></li>
+            <li><a href="../../compare/index.html">2–4 家横向对比工具</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>内容与文档</h3>
+          <ul>
+            <li><a href="../../airport/index.html">14 家机场资料库</a></li>
+            <li><a href="../../review/index.html">14 篇独立评测</a></li>
+            <li><a href="../../guides/index.html">客户端教程（30篇）</a></li>
+            <li><a href="../../blog/index.html">选型指南（100篇）</a></li>
+            <li><a href="../../glossary/index.html">技术知识百科</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>规范与信任</h3>
+          <ul>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../editorial-policy/index.html">编辑政策与推广披露</a></li>
+            <li><a href="../../contact/index.html">联系方式</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 节点观察 (jichangcn.click). 仅供技术科普与资费信息参考。</span>
+        <span>最近核验：2026-12-03 · 原生 HTML5/CSS3 极速驱动</span>
+      </div>
+    </div>
+  </footer>
   <script src="../../js/airports-data.js" defer></script>
   <script src="../../js/main.js" defer></script>
   

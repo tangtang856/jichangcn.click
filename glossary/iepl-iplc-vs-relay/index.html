@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>什么是机场节点中的 IEPL/IPLC 专线与公网中转线路？ | 节点观察</title>
+  <meta name="description" content="通俗对比跨境直连、公网中转与 IEPL/IPLC 专线的技术架构、成本差异与适用场景。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jichangcn.click/glossary/iepl-iplc-vs-relay/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="节点观察">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="什么是机场节点中的 IEPL/IPLC 专线与公网中转线路？ | 节点观察">
+  <meta property="og:description" content="通俗对比跨境直连、公网中转与 IEPL/IPLC 专线的技术架构、成本差异与适用场景。">
+  <meta property="og:url" content="https://jichangcn.click/glossary/iepl-iplc-vs-relay/">
+  <meta property="og:image" content="https://jichangcn.click/images/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="什么是机场节点中的 IEPL/IPLC 专线与公网中转线路？ | 节点观察">
+  <meta name="twitter:description" content="通俗对比跨境直连、公网中转与 IEPL/IPLC 专线的技术架构、成本差异与适用场景。">
+  <meta name="twitter:image" content="https://jichangcn.click/images/og-cover.svg">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "节点观察",
+  "url": "https://jichangcn.click/",
+  "logo": "https://jichangcn.click/images/og-cover.svg"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "节点观察",
+  "url": "https://jichangcn.click/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://jichangcn.click/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "知识百科",
+      "item": "https://jichangcn.click/glossary/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "机场节点线路解析",
+      "item": "https://jichangcn.click/glossary/iepl-iplc-vs-relay/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "机场节点线路解析：IEPL/IPLC 专线与公网中转的区别",
+  "description": "通俗对比跨境直连、公网中转与 IEPL/IPLC 专线的技术架构、成本差异与适用场景。",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "author": {
+    "@type": "Organization",
+    "name": "节点观察编辑部"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "节点观察",
+    "url": "https://jichangcn.click/"
+  },
+  "mainEntityOfPage": "https://jichangcn.click/glossary/iepl-iplc-vs-relay/"
+}
+  </script>
+</head>
+<body data-root="../..">
+  
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">节点</span>
+        <span>节点观察</span>
+        <span class="brand-sub">jichangcn.click</span>
+      </a>
+      <nav id="main-nav" class="main-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+        <a href="../../recommend/index.html">机场推荐</a>
+        <a href="../../ranking/overall/index.html">机场排行</a>
+        <a href="../../review/index.html">机场评测</a>
+        <a href="../../compare/index.html">机场对比</a>
+        <a href="../../guides/index.html" aria-current="page">使用教程</a>
+        <a href="../../blog/index.html">博客文章</a>
+      </nav>
+      <div class="header-actions">
+        <button id="open-search-btn" class="btn-search" type="button" aria-label="打开站内搜索">搜索</button>
+        <button id="mobile-menu-btn" class="btn-menu" type="button" aria-expanded="false" aria-controls="main-nav">菜单</button>
+      </div>
+    </div>
+  </header>
+  <div id="search-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <span id="search-modal-title" class="badge badge-blue">站内搜索</span>
+        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：机场推荐、性价比、Clash、Mullvad、AI 节点..." autocomplete="off">
+        <button id="close-search-btn" class="modal-close" type="button">关闭</button>
+      </div>
+      <div id="site-search-results" class="modal-results"></div>
+    </div>
+  </div>
+  <main id="main-content">
+    
+    <div class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../glossary/index.html">知识百科</a> <span aria-hidden="true">/</span> <span aria-current="page">机场节点线路解析</span></nav>
+        <div class="card-meta" style="margin-top:12px;">
+          <span class="badge badge-blue">知识百科</span>
+          <span>发布与核验日期：2026-12-03</span>
+        </div>
+        <h1>机场节点线路解析：IEPL/IPLC 专线与公网中转的区别</h1>
+        <p class="lead">机场介绍页最常出现的词就是“中转”和“IEPL/IPLC 专线”。它们决定的是数据包从你电脑出发后如何跨越国际出口。</p>
+      </div>
+    </div>
+    <div class="container article-layout">
+      <article class="article-body">
+        
+        <h2 id="direct">一、公网直连（Direct）</h2>
+        <p>你的设备直接通过普通民用国际宽带连接海外落地服务器。优点是成本最低；缺点是在晚高峰国际出口拥塞或网络策略收紧时，延迟飙升、丢包率极高，尤其是电信普通民用线路体验极不稳定。</p>
+        <h2 id="relay">二、公网中转（Transit / Relay）</h2>
+        <p>先连接国内某台接入优质 BGP 或优化线路的中转机，再由该中转机把加密流量转发至海外落地节点。因为中转机房的国际出口带宽通常优于普通家庭宽带，因此稳定性明显好于直连。</p>
+        <h2 id="iepl">三、IPLC / IEPL 专线</h2>
+        <p>IPLC（国际私有租用线路）与 IEPL（国际以太网专线）属于运营商级点对点内网传输通道，不经过常规公共互联网国际出口的拥塞节点，因此延迟低、抖动小，但带宽采购成本高昂，往往体现在高单价或较高的流量倍率上。</p>
+        <p>相关教程：<a href="../../guides/clash-rules/index.html">如何在客户端切换不同线路节点与配置分流</a> · <a href="../../recommend/premium/index.html">高端专线专题</a>。</p>
+      </article>
+      
+  <aside class="sidebar" aria-label="侧边栏导航">
+    
+    <div class="sidebar-box">
+      <h3>相关专题与工具</h3>
+      <ul class="sidebar-links">
+        <li><a href="../../guides/clash-rules/index.html">Clash 分流规则教程</a></li><li><a href="../../guides/windows/index.html">Windows 客户端教程</a></li><li><a href="../../glossary/index.html">返回百科首页</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-box">
+      <h3>最近核验与更新</h3>
+      <ul class="sidebar-links">
+        <li><a href="../../ranking/overall/index.html">综合排行榜（2026-12-03）</a></li>
+        <li><a href="../../compare/index.html">2–4 家同屏对比工具</a></li>
+        <li><a href="../../blog/how-to-choose-cost-effective-airport/index.html">性价比单价核算指南</a></li>
+        <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+      </ul>
+    </div>
+  </aside>
+    </div>
+  </main>
+  
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>节点观察 · jichangcn.click</h3>
+          <p>专注中文用户的跨境网络工具、机场节点概念解析、商业 VPN 官方资料核验与客户端配置指南。我们坚持区分“官方公开资料”与“尚未核实项目”，不虚构任何测速数据。</p>
+        </div>
+        <div>
+          <h3>核心导航</h3>
+          <ul>
+            <li><a href="../../recommend/index.html">按需求推荐</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">横向对比工具</a></li>
+            <li><a href="../../guides/index.html">客户端教程中心</a></li>
+            <li><a href="../../glossary/index.html">技术知识百科</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>资料与文章</h3>
+          <ul>
+            <li><a href="../../airport/index.html">服务商资料库</a></li>
+            <li><a href="../../review/index.html">独立资料评测</a></li>
+            <li><a href="../../blog/index.html">选型与避坑指南</a></li>
+            <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>站点规范与信任</h3>
+          <ul>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../editorial-policy/index.html">编辑政策与评分依据</a></li>
+            <li><a href="../../contact/index.html">联系方式</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 节点观察 (jichangcn.click). 仅供技术科普与合规信息参考。</span>
+        <span>最后核验日期：2026-12-03 · 纯静态 HTML/CSS 驱动</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../../js/airports-data.js" defer></script>
+  <script src="../../js/main.js" defer></script>
+</body>
+</html>

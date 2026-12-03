@@ -1,0 +1,110 @@
+/* 全局交互脚本：移动端折叠导航与站内即时搜索（纯原生 JS，兼容 file:// 与 HTTPS） */
+(function () {
+  var rootPrefix = document.body.getAttribute("data-root") || ".";
+
+  function resolvePath(relPath) {
+    if (rootPrefix === ".") return relPath;
+    return rootPrefix.replace(/\/+$/, "") + "/" + relPath.replace(/^\/+/, "");
+  }
+
+  // 1. Mobile Navigation Drawer
+  var menuBtn = document.getElementById("mobile-menu-btn");
+  var mainNav = document.getElementById("main-nav");
+  if (menuBtn && mainNav) {
+    menuBtn.addEventListener("click", function () {
+      var expanded = menuBtn.getAttribute("aria-expanded") === "true";
+      menuBtn.setAttribute("aria-expanded", String(!expanded));
+      mainNav.classList.toggle("is-open", !expanded);
+    });
+  }
+
+  // 2. Global Search Modal
+  var searchBtn = document.getElementById("open-search-btn");
+  var modal = document.getElementById("search-modal");
+  var closeBtn = document.getElementById("close-search-btn");
+  var input = document.getElementById("site-search-input");
+  var resultsBox = document.getElementById("site-search-results");
+
+  function renderSearchResults(query) {
+    if (!resultsBox || !window.SITE_SEARCH_INDEX) return;
+    var q = (query || "").trim().toLowerCase();
+    var items = window.SITE_SEARCH_INDEX;
+    var filtered = q
+      ? items.filter(function (item) {
+          return (
+            item.title.toLowerCase().indexOf(q) !== -1 ||
+            item.desc.toLowerCase().indexOf(q) !== -1 ||
+            item.type.toLowerCase().indexOf(q) !== -1
+          );
+        })
+      : items.slice(0, 10);
+
+    if (filtered.length === 0) {
+      resultsBox.innerHTML =
+        '<div class="empty-state">未找到与“' +
+        q.replace(/[<>&"]/g, "") +
+        '”匹配的页面或品牌资料，请尝试搜索：机场、VPN、Mullvad、Clash、性价比。</div>';
+      return;
+    }
+
+    resultsBox.innerHTML = filtered
+      .slice(0, 14)
+      .map(function (item) {
+        return (
+          '<a class="search-item" href="' +
+          resolvePath(item.path) +
+          '">' +
+          '<span class="search-item-title">[' +
+          item.type +
+          "] " +
+          item.title +
+          "</span>" +
+          '<span class="search-item-desc">' +
+          item.desc +
+          "</span>" +
+          "</a>"
+        );
+      })
+      .join("");
+  }
+
+  function openModal() {
+    if (!modal) return;
+    modal.classList.add("is-open");
+    modal.setAttribute("aria-hidden", "false");
+    renderSearchResults(input ? input.value : "");
+    if (input) setTimeout(function () { input.focus(); }, 30);
+  }
+
+  function closeModal() {
+    if (!modal) return;
+    modal.classList.remove("is-open");
+    modal.setAttribute("aria-hidden", "true");
+  }
+
+  if (searchBtn && modal) {
+    searchBtn.addEventListener("click", openModal);
+  }
+  if (closeBtn) {
+    closeBtn.addEventListener("click", closeModal);
+  }
+  if (modal) {
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal) closeModal();
+    });
+  }
+  if (input) {
+    input.addEventListener("input", function () {
+      renderSearchResults(input.value);
+    });
+  }
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && modal && modal.classList.contains("is-open")) {
+      closeModal();
+    }
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+      e.preventDefault();
+      openModal();
+    }
+  });
+})();

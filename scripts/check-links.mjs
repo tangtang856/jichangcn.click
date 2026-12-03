@@ -1,0 +1,75 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = process.cwd();
+
+function walkHtml(dir, list = []) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (["dist", "node_modules", ".git", "docs", "scripts"].includes(entry.name)) continue;
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walkHtml(full, list);
+    else if (entry.isFile() && entry.name.endsWith(".html")) list.push(full);
+  }
+  return list;
+}
+
+const files = walkHtml(ROOT).sort();
+const errors = [];
+const inboundCounts = new Map();
+
+for (const f of files) {
+  inboundCounts.set(path.resolve(f), 0);
+}
+
+for (const file of files) {
+  const rel = path.relative(ROOT, file).replace(/\\/g, "/");
+  const dir = path.dirname(file);
+  const html = fs.readFileSync(file, "utf8");
+
+  const attrMatches = [...html.matchAll(/\b(?:href|src)=["']([^"']+)["']/gi)];
+  for (const m of attrMatches) {
+    const val = m[1].trim();
+    if (
+      !val ||
+      val.startsWith("#") ||
+      val.startsWith("http://") ||
+      val.startsWith("https://") ||
+      val.startsWith("mailto:") ||
+      val.startsWith("tel:")
+    ) {
+      continue;
+    }
+
+    // Enforce relative path rule (no leading /)
+    if (val.startsWith("/")) {
+      errors.push(`[${rel}] Forbidden root-absolute path "${val}" (must be relative for file:// compatibility)`);
+      continue;
+    }
+
+    const cleanVal = val.split("#")[0].split("?")[0];
+    const target = path.resolve(dir, cleanVal);
+    if (!fs.existsSync(target)) {
+      errors.push(`[${rel}] Broken relative reference "${val}" -> ${target}`);
+    } else if (target.endsWith(".html") && inboundCounts.has(target)) {
+      if (target !== path.resolve(file)) {
+        inboundCounts.set(target, inboundCounts.get(target) + 1);
+      }
+    }
+  }
+}
+
+// Check orphan pages (exclude 404.html)
+for (const [absPath, count] of inboundCounts.entries()) {
+  const rel = path.relative(ROOT, absPath).replace(/\\/g, "/");
+  if (rel === "404.html" || rel === "index.html") continue;
+  if (count === 0) {
+    errors.push(`[${rel}] Orphan page detected (0 inbound internal links)`);
+  }
+}
+
+if (errors.length > 0) {
+  console.error("Link & Relative Path Check FAILED:\n" + errors.map((e) => " - " + e).join("\n"));
+  process.exit(1);
+}
+
+console.log(`Link & Relative Path Check PASSED: ${files.length} pages verified, 0 broken links, 0 root-absolute paths, 0 orphans.`);

@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Windows 电脑机场节点与 VPN 客户端配置教程（新手完整版） | 节点观察</title>
-  <meta name="description" content="Windows 10/11 配置商业 VPN 或 Clash/Mihomo 代理客户端的完整步骤、系统代理 vs TUN 模式对比及常见断网排查。">
+  <meta name="description" content="Windows 10/11 配置 Clash Verge Rev / Mihomo 等代理客户端的完整步骤、系统代理 vs TUN 模式对比及断网排查。">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://jichangcn.click/guides/windows/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="节点观察">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="Windows 电脑机场节点与 VPN 客户端配置教程（新手完整版） | 节点观察">
-  <meta property="og:description" content="Windows 10/11 配置商业 VPN 或 Clash/Mihomo 代理客户端的完整步骤、系统代理 vs TUN 模式对比及常见断网排查。">
+  <meta property="og:description" content="Windows 10/11 配置 Clash Verge Rev / Mihomo 等代理客户端的完整步骤、系统代理 vs TUN 模式对比及断网排查。">
   <meta property="og:url" content="https://jichangcn.click/guides/windows/">
   <meta property="og:image" content="https://jichangcn.click/images/og-cover.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Windows 电脑机场节点与 VPN 客户端配置教程（新手完整版） | 节点观察">
-  <meta name="twitter:description" content="Windows 10/11 配置商业 VPN 或 Clash/Mihomo 代理客户端的完整步骤、系统代理 vs TUN 模式对比及常见断网排查。">
+  <meta name="twitter:description" content="Windows 10/11 配置 Clash Verge Rev / Mihomo 等代理客户端的完整步骤、系统代理 vs TUN 模式对比及断网排查。">
   <meta name="twitter:image" content="https://jichangcn.click/images/og-cover.svg">
   <link rel="stylesheet" href="../../css/style.css">
   <script type="application/ld+json">
@@ -67,7 +67,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Windows 使用教程：客户端安装、订阅导入与分流设置",
-  "description": "Windows 10/11 配置商业 VPN 或 Clash/Mihomo 代理客户端的完整步骤、系统代理 vs TUN 模式对比及常见断网排查。",
+  "description": "Windows 10/11 配置 Clash Verge Rev / Mihomo 等代理客户端的完整步骤、系统代理 vs TUN 模式对比及断网排查。",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
   "author": {
@@ -112,7 +112,7 @@
     <div class="modal-panel">
       <div class="modal-head">
         <span id="search-modal-title" class="badge badge-blue">站内搜索</span>
-        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：机场推荐、性价比、Clash、Mullvad、AI 节点..." autocomplete="off">
+        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：微风网络、飞猫云、IEPL、性价比、Clash..." autocomplete="off">
         <button id="close-search-btn" class="modal-close" type="button">关闭</button>
       </div>
       <div id="site-search-results" class="modal-results"></div>
@@ -125,29 +125,28 @@
         <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span> <span aria-current="page">Windows 使用教程</span></nav>
         <div class="card-meta" style="margin-top:12px;">
           <span class="badge badge-blue">平台实操教程</span>
-          <span>发布与核验日期：2026-12-03</span>
+          <span>更新日期：2026-12-03</span>
         </div>
         <h1>Windows 使用教程：客户端安装、订阅导入与分流设置</h1>
-        <p class="lead">在 Windows 电脑上使用代理工具时，90% 的异常都源于系统代理未正确关闭、其他杀毒/加速器软件端口冲突，或者混淆了系统代理与 TUN 虚拟网卡模式。</p>
+        <p class="lead">在 Windows 电脑上使用机场节点时，90% 的异常都源于系统代理未正确关闭、其他加速器端口冲突，或者混淆了系统代理与 TUN 虚拟网卡模式。</p>
       </div>
     </div>
     <div class="container article-layout">
       <article class="article-body">
         
-        <h2 id="choice">一、商业 VPN 原生客户端 vs 通用代理客户端</h2>
-        <p>如果你购买的是 <strong>Mullvad、Proton VPN、NordVPN、Surfshark 或 Windscribe</strong> 等商业 VPN，直接安装官网提供的 Windows 客户端登录并选择协议（推荐 WireGuard 或混淆协议）即可，无需手动配置订阅链接。</p>
-        <p>如果你使用的是基于 Clash/Mihomo、Sing-box 内核的机场订阅服务，则需下载对应开源客户端。</p>
+        <h2 id="choice">一、选择合适的 Windows 客户端</h2>
+        <p>本站收录的 14 家机场主要支持 <strong>Shadowsocks、Trojan、VLESS 与 Hysteria2</strong> 等协议，Windows 端通常使用开源内核客户端（如 Clash Verge Rev、v2rayN）或部分服务商官方提供的轻量一键客户端。</p>
         <h2 id="steps">二、标准配置步骤</h2>
         <ol>
-          <li><strong>从官方开源仓库下载客户端：</strong>切勿通过搜索引擎广告或陌生网盘下载修改版安装包，校验 SHA-256 哈希更稳妥。</li>
-          <li><strong>导入订阅或登录账号：</strong>复制服务商后台的订阅链接（Subscribe URL）粘贴至客户端“配置/订阅”栏并更新。</li>
-          <li><strong>切换为规则模式（Rule）：</strong>首次启动先选择 <code>Rule</code>（规则分流），避免国内网站也走跨境节点。</li>
-          <li><strong>开启系统代理（System Proxy）：</strong>打开开关后，浏览器即可正常访问；若需要让不支持系统代理的命令行、游戏或桌面软件走代理，再考虑启用 <code>TUN 模式</code>。</li>
+          <li><strong>从官方开源仓库或服务商后台下载客户端：</strong>切勿通过搜索引擎广告下载不明来源安装包。</li>
+          <li><strong>复制并导入订阅链接：</strong>在机场用户中心点击“复制订阅地址”，粘贴至客户端“配置/订阅”栏点击更新即可自动拉取全部地区节点。</li>
+          <li><strong>切换为规则模式（Rule）：</strong>首次启动先选择 <code>Rule</code>（规则分流），避免国内网站也走跨境节点浪费流量。</li>
+          <li><strong>开启系统代理（System Proxy）：</strong>打开开关后浏览器即可正常访问；若需要让命令行或不支持系统代理的桌面软件走代理，再开启 <code>TUN 模式</code>。</li>
         </ol>
         <h2 id="troubleshoot">三、常见故障排查</h2>
         <ul>
-          <li><strong>关闭软件后彻底断网：</strong>这是因为异常退出导致 Windows 系统代理残留 <code>127.0.0.1</code>，打开系统“设置 → 网络和 Internet → 代理”关闭手动代理即可恢复。</li>
-          <li><strong>浏览器提示 DNS 错误：</strong>排查系统或浏览器安全 DNS（DoH）冲突，可阅读 <a href="../../glossary/dns-leak-and-webrtc/index.html">DNS 泄漏与排查百科</a>。</li>
+          <li><strong>关闭软件后无法上网：</strong>这是异常退出导致 Windows 系统代理残留 <code>127.0.0.1</code>，打开系统“设置 → 网络和 Internet → 代理”关闭手动代理即可恢复。</li>
+          <li><strong>所有节点显示超时（Timeout）：</strong>先同步电脑系统时间误差（VLESS/Trojan 对系统时间敏感），再尝试更新一次订阅地址。</li>
         </ul>
         <p>延伸阅读：<a href="../clash-rules/index.html">Clash 分流规则教程</a> · <a href="../../recommend/beginner/index.html">新手入门推荐专题</a>。</p>
       </article>
@@ -157,16 +156,16 @@
     <div class="sidebar-box">
       <h3>相关专题与工具</h3>
       <ul class="sidebar-links">
-        <li><a href="../../glossary/proxy-protocols-ss-trojan-vless-wireguard/index.html">协议解析：WireGuard / SS / Trojan</a></li><li><a href="../../glossary/split-tunneling-routing-rules/index.html">规则分流与全局模式区别</a></li><li><a href="../../recommend/beginner/index.html">新手推荐专题</a></li>
+        <li><a href="../../glossary/proxy-protocols-ss-trojan-vless-wireguard/index.html">协议解析：SS / Trojan / VLESS</a></li><li><a href="../../glossary/split-tunneling-routing-rules/index.html">规则分流与全局模式区别</a></li><li><a href="../../recommend/beginner/index.html">新手推荐专题</a></li>
       </ul>
     </div>
     <div class="sidebar-box">
       <h3>最近核验与更新</h3>
       <ul class="sidebar-links">
-        <li><a href="../../ranking/overall/index.html">综合排行榜（2026-12-03）</a></li>
+        <li><a href="../../ranking/overall/index.html">14 家综合排行榜（2026-12-03）</a></li>
+        <li><a href="../../ranking/value/index.html">性价比每 GB 单价榜</a></li>
         <li><a href="../../compare/index.html">2–4 家同屏对比工具</a></li>
-        <li><a href="../../blog/how-to-choose-cost-effective-airport/index.html">性价比单价核算指南</a></li>
-        <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+        <li><a href="../../editorial-policy/index.html">编辑政策与推广披露</a></li>
       </ul>
     </div>
   </aside>
@@ -178,7 +177,7 @@
       <div class="footer-grid">
         <div>
           <h3>节点观察 · jichangcn.click</h3>
-          <p>专注中文用户的跨境网络工具、机场节点概念解析、商业 VPN 官方资料核验与客户端配置指南。我们坚持区分“官方公开资料”与“尚未核实项目”，不虚构任何测速数据。</p>
+          <p>专注中文用户的机场推荐、VPN 节点科普、14 家主流机场套餐单价对比与跨平台客户端教程。我们坚持区分“已收录资料”与“尚未核实实测项”，不虚构任何测速跑分。</p>
         </div>
         <div>
           <h3>核心导航</h3>
@@ -194,7 +193,7 @@
         <div>
           <h3>资料与文章</h3>
           <ul>
-            <li><a href="../../airport/index.html">服务商资料库</a></li>
+            <li><a href="../../airport/index.html">14 家机场资料库</a></li>
             <li><a href="../../review/index.html">独立资料评测</a></li>
             <li><a href="../../blog/index.html">选型与避坑指南</a></li>
             <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
@@ -204,7 +203,7 @@
           <h3>站点规范与信任</h3>
           <ul>
             <li><a href="../../about/index.html">关于我们</a></li>
-            <li><a href="../../editorial-policy/index.html">编辑政策与评分依据</a></li>
+            <li><a href="../../editorial-policy/index.html">编辑政策与推广披露</a></li>
             <li><a href="../../contact/index.html">联系方式</a></li>
             <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
             <li><a href="../../disclaimer/index.html">免责声明</a></li>

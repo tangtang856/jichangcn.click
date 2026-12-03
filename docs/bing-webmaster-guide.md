@@ -25,7 +25,7 @@
 **操作步骤（人工）：**
 1. 进入 BWT 左侧菜单 **Sitemaps** -> **Submit sitemap**。
 2. 填入：`https://jichangcn.click/sitemap-index.xml` 并提交。
-3. 观察状态是否为 `Success`，确认发现的 URL 数量与当前正式页面数（49 个可索引页面）一致。
+3. 观察状态是否为 `Success`，确认发现的 URL 数量与当前正式页面数（67 个可索引页面）一致。
 
 ---
 

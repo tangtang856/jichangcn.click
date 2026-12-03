@@ -9,7 +9,7 @@
 
   if (!picker || !tableContainer || !data.length) return;
 
-  var selectedIds = ["mullvad-vpn", "proton-vpn", "surfshark"];
+  var selectedIds = ["breezenet", "feimaoyun", "yinxingren"];
 
   function resolvePath(rel) {
     return rootPrefix.replace(/\/+$/, "") + "/" + rel.replace(/^\/+/, "");
@@ -24,19 +24,18 @@
   }
 
   function formatPerGB(airport) {
-    var hasFixedGB = (airport.plans || []).some(function (p) {
-      return typeof p.dataGB === "number" && p.dataGB > 0 && p.price > 0;
-    });
-    if (!hasFixedGB) {
-      return "不限流量（官方月付/长约无固定 GB 配额限制，受合理使用条款约束）";
-    }
-    var customPlan = airport.plans.find(function (p) {
-      return typeof p.dataGB === "number" && p.dataGB > 0 && p.price > 0;
-    });
-    if (!customPlan) return "尚未核实";
-    var effectiveGB = customPlan.dataGB / (customPlan.multiplier || 1);
-    var perGB = (customPlan.price / effectiveGB).toFixed(2);
-    return customPlan.currency + " " + perGB + " / GB（基于 " + customPlan.name + "）";
+    var plans = airport.plans || [];
+    if (!plans.length) return "尚未核实";
+    return plans
+      .map(function (p) {
+        if (typeof p.dataGB === "number" && p.dataGB > 0) {
+          var effectiveGB = p.dataGB / (p.multiplier || 1);
+          var perGB = (p.price / effectiveGB).toFixed(3);
+          return p.name + "（" + p.billingLabel + "）：¥" + perGB + "/GB";
+        }
+        return p.name + "：尚未核实";
+      })
+      .join("；");
   }
 
   function toggleSelection(id) {
@@ -86,7 +85,7 @@
       .filter(Boolean);
 
     if (countHint) {
-      countHint.textContent = "已选择 " + chosen.length + " 家（建议选择 2–4 家进行横向对照）";
+      countHint.textContent = "已选择 " + chosen.length + " 家（建议选择 2–4 家进行横向对照，共收录 " + data.length + " 家）";
     }
 
     if (chosen.length === 0) {
@@ -111,13 +110,19 @@
         }
       },
       {
+        label: "线路类型",
+        fn: function (a) {
+          return esc(a.lineType);
+        }
+      },
+      {
         label: "起步/参考价格",
         fn: function (a) {
           return esc(a.priceNote);
         }
       },
       {
-        label: "套餐流量",
+        label: "套餐与流量",
         fn: function (a) {
           return esc(a.trafficSummary);
         }
@@ -131,7 +136,7 @@
       {
         label: "节点地区",
         fn: function (a) {
-          return esc((a.regions || []).join("；"));
+          return esc((a.regions || []).join("、"));
         }
       },
       {
@@ -187,12 +192,19 @@
         }
       },
       {
-        label: "深入档案",
+        label: "评测与官网直达",
         fn: function (a) {
           return (
+            '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
             '<a class="btn btn-secondary" href="' +
             resolvePath("review/" + a.slug + "/index.html") +
-            '">阅读评测</a>'
+            '">阅读评测</a>' +
+            (a.affiliateUrl
+              ? '<a class="btn btn-primary" href="' +
+                esc(a.affiliateUrl) +
+                '" target="_blank" rel="noopener noreferrer nofollow">直达官网 ↗</a>'
+              : "") +
+            "</div>"
           );
         }
       }

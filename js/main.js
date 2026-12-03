@@ -43,7 +43,7 @@
       resultsBox.innerHTML =
         '<div class="empty-state">未找到与“' +
         q.replace(/[<>&"]/g, "") +
-        '”匹配的页面或品牌资料，请尝试搜索：机场、VPN、Mullvad、Clash、性价比。</div>';
+        '”匹配的页面或品牌资料，请尝试搜索：微风网络、飞猫云、隐形人、IEPL、性价比、Clash。</div>';
       return;
     }
 

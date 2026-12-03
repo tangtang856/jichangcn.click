@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>iOS iPhone/iPad 外区客户端与 VPN 配置注意事项 | 节点观察</title>
-  <meta name="description" content="iPhone 与 iPad 配置 VPN 或代理客户端指南：外区 Apple ID 合规准备、Shadowrocket/Stash 等工具思路与断流处理。">
+  <meta name="description" content="iPhone 与 iPad 配置代理客户端指南：外区 Apple ID 合规准备、Shadowrocket/Stash 等工具思路与按需连接设置。">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://jichangcn.click/guides/ios/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="节点观察">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="iOS iPhone/iPad 外区客户端与 VPN 配置注意事项 | 节点观察">
-  <meta property="og:description" content="iPhone 与 iPad 配置 VPN 或代理客户端指南：外区 Apple ID 合规准备、Shadowrocket/Stash 等工具思路与断流处理。">
+  <meta property="og:description" content="iPhone 与 iPad 配置代理客户端指南：外区 Apple ID 合规准备、Shadowrocket/Stash 等工具思路与按需连接设置。">
   <meta property="og:url" content="https://jichangcn.click/guides/ios/">
   <meta property="og:image" content="https://jichangcn.click/images/og-cover.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="iOS iPhone/iPad 外区客户端与 VPN 配置注意事项 | 节点观察">
-  <meta name="twitter:description" content="iPhone 与 iPad 配置 VPN 或代理客户端指南：外区 Apple ID 合规准备、Shadowrocket/Stash 等工具思路与断流处理。">
+  <meta name="twitter:description" content="iPhone 与 iPad 配置代理客户端指南：外区 Apple ID 合规准备、Shadowrocket/Stash 等工具思路与按需连接设置。">
   <meta name="twitter:image" content="https://jichangcn.click/images/og-cover.svg">
   <link rel="stylesheet" href="../../css/style.css">
   <script type="application/ld+json">
@@ -67,7 +67,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "iOS 使用教程：App Store 地区准备与客户端配置要点",
-  "description": "iPhone 与 iPad 配置 VPN 或代理客户端指南：外区 Apple ID 合规准备、Shadowrocket/Stash 等工具思路与断流处理。",
+  "description": "iPhone 与 iPad 配置代理客户端指南：外区 Apple ID 合规准备、Shadowrocket/Stash 等工具思路与按需连接设置。",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
   "author": {
@@ -112,7 +112,7 @@
     <div class="modal-panel">
       <div class="modal-head">
         <span id="search-modal-title" class="badge badge-blue">站内搜索</span>
-        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：机场推荐、性价比、Clash、Mullvad、AI 节点..." autocomplete="off">
+        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：微风网络、飞猫云、IEPL、性价比、Clash..." autocomplete="off">
         <button id="close-search-btn" class="modal-close" type="button">关闭</button>
       </div>
       <div id="site-search-results" class="modal-results"></div>
@@ -125,10 +125,10 @@
         <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span> <span aria-current="page">iOS 使用教程</span></nav>
         <div class="card-meta" style="margin-top:12px;">
           <span class="badge badge-blue">平台实操教程</span>
-          <span>发布与核验日期：2026-12-03</span>
+          <span>更新日期：2026-12-03</span>
         </div>
         <h1>iOS 使用教程：App Store 地区准备与客户端配置要点</h1>
-        <p class="lead">由于地区商店政策差异，绝大多数第三方代理软件与主流国际 VPN 客户端均不在中国区 App Store 上架，iOS 用户需要提前理清外区 Apple ID 的使用规范。</p>
+        <p class="lead">由于地区商店政策差异，主流代理客户端均不在中国区 App Store 上架，iOS 用户需要提前理清外区 Apple ID 的安全使用规范。</p>
       </div>
     </div>
     <div class="container article-layout">
@@ -140,7 +140,7 @@
           <li><strong>优先自行注册正规地区账号：</strong>如美区或港区账号，避免使用来路不明的共享号。</li>
         </ul>
         <h2 id="config">二、客户端运行机制与日常设置</h2>
-        <p>商业 VPN（如 Mullvad、Proton VPN、Surfshark、NordVPN、Windscribe）在对应区商店搜索官方原名安装即可，由系统原生 Network Extension 托管隧道。若使用 Clash/代理订阅类软件，导入订阅后同样建议设为<strong>规则分流（Rule）</strong>，并开启“按需连接（Connect On Demand）”以在切换蜂窝与 Wi-Fi 时自动恢复连接。</p>
+        <p>在 iOS 上常用的多协议客户端（如 Shadowrocket、Stash、Quantumult X 等）均支持直接扫码或一键导入机场订阅链接。导入后建议保持在<strong>规则分流（Rule / Config）</strong>模式，并开启“按需连接（Connect On Demand）”以在切换蜂窝与 Wi-Fi 时自动恢复隧道。</p>
         <p>延伸阅读：<a href="../../glossary/proxy-protocols-ss-trojan-vless-wireguard/index.html">主流协议与客户端兼容性</a> · <a href="../../recommend/beginner/index.html">新手入门推荐</a>。</p>
       </article>
       
@@ -149,16 +149,16 @@
     <div class="sidebar-box">
       <h3>相关专题与工具</h3>
       <ul class="sidebar-links">
-        <li><a href="../../glossary/proxy-protocols-ss-trojan-vless-wireguard/index.html">协议解析：WireGuard / SS / Trojan</a></li><li><a href="../../glossary/split-tunneling-routing-rules/index.html">规则分流与全局模式区别</a></li><li><a href="../../recommend/beginner/index.html">新手推荐专题</a></li>
+        <li><a href="../../glossary/proxy-protocols-ss-trojan-vless-wireguard/index.html">协议解析：SS / Trojan / VLESS</a></li><li><a href="../../glossary/split-tunneling-routing-rules/index.html">规则分流与全局模式区别</a></li><li><a href="../../recommend/beginner/index.html">新手推荐专题</a></li>
       </ul>
     </div>
     <div class="sidebar-box">
       <h3>最近核验与更新</h3>
       <ul class="sidebar-links">
-        <li><a href="../../ranking/overall/index.html">综合排行榜（2026-12-03）</a></li>
+        <li><a href="../../ranking/overall/index.html">14 家综合排行榜（2026-12-03）</a></li>
+        <li><a href="../../ranking/value/index.html">性价比每 GB 单价榜</a></li>
         <li><a href="../../compare/index.html">2–4 家同屏对比工具</a></li>
-        <li><a href="../../blog/how-to-choose-cost-effective-airport/index.html">性价比单价核算指南</a></li>
-        <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+        <li><a href="../../editorial-policy/index.html">编辑政策与推广披露</a></li>
       </ul>
     </div>
   </aside>
@@ -170,7 +170,7 @@
       <div class="footer-grid">
         <div>
           <h3>节点观察 · jichangcn.click</h3>
-          <p>专注中文用户的跨境网络工具、机场节点概念解析、商业 VPN 官方资料核验与客户端配置指南。我们坚持区分“官方公开资料”与“尚未核实项目”，不虚构任何测速数据。</p>
+          <p>专注中文用户的机场推荐、VPN 节点科普、14 家主流机场套餐单价对比与跨平台客户端教程。我们坚持区分“已收录资料”与“尚未核实实测项”，不虚构任何测速跑分。</p>
         </div>
         <div>
           <h3>核心导航</h3>
@@ -186,7 +186,7 @@
         <div>
           <h3>资料与文章</h3>
           <ul>
-            <li><a href="../../airport/index.html">服务商资料库</a></li>
+            <li><a href="../../airport/index.html">14 家机场资料库</a></li>
             <li><a href="../../review/index.html">独立资料评测</a></li>
             <li><a href="../../blog/index.html">选型与避坑指南</a></li>
             <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
@@ -196,7 +196,7 @@
           <h3>站点规范与信任</h3>
           <ul>
             <li><a href="../../about/index.html">关于我们</a></li>
-            <li><a href="../../editorial-policy/index.html">编辑政策与评分依据</a></li>
+            <li><a href="../../editorial-policy/index.html">编辑政策与推广披露</a></li>
             <li><a href="../../contact/index.html">联系方式</a></li>
             <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
             <li><a href="../../disclaimer/index.html">免责声明</a></li>

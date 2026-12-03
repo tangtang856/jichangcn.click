@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Android 安卓手机 VPN 与机场节点配置教程 | 节点观察</title>
-  <meta name="description" content="安卓手机安装与配置 VPN/代理客户端的完整指南：APK 安全校验、电池后台保活与分应用代理（Per-App Proxy）设置。">
+  <meta name="description" content="安卓手机安装与配置 Clash Meta / v2rayNG 客户端的完整指南：APK 安全校验、电池后台保活与分应用代理设置。">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://jichangcn.click/guides/android/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="节点观察">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="Android 安卓手机 VPN 与机场节点配置教程 | 节点观察">
-  <meta property="og:description" content="安卓手机安装与配置 VPN/代理客户端的完整指南：APK 安全校验、电池后台保活与分应用代理（Per-App Proxy）设置。">
+  <meta property="og:description" content="安卓手机安装与配置 Clash Meta / v2rayNG 客户端的完整指南：APK 安全校验、电池后台保活与分应用代理设置。">
   <meta property="og:url" content="https://jichangcn.click/guides/android/">
   <meta property="og:image" content="https://jichangcn.click/images/og-cover.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Android 安卓手机 VPN 与机场节点配置教程 | 节点观察">
-  <meta name="twitter:description" content="安卓手机安装与配置 VPN/代理客户端的完整指南：APK 安全校验、电池后台保活与分应用代理（Per-App Proxy）设置。">
+  <meta name="twitter:description" content="安卓手机安装与配置 Clash Meta / v2rayNG 客户端的完整指南：APK 安全校验、电池后台保活与分应用代理设置。">
   <meta name="twitter:image" content="https://jichangcn.click/images/og-cover.svg">
   <link rel="stylesheet" href="../../css/style.css">
   <script type="application/ld+json">
@@ -67,7 +67,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Android 使用教程：客户端选型、电池优化与常驻连接",
-  "description": "安卓手机安装与配置 VPN/代理客户端的完整指南：APK 安全校验、电池后台保活与分应用代理（Per-App Proxy）设置。",
+  "description": "安卓手机安装与配置 Clash Meta / v2rayNG 客户端的完整指南：APK 安全校验、电池后台保活与分应用代理设置。",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
   "author": {
@@ -112,7 +112,7 @@
     <div class="modal-panel">
       <div class="modal-head">
         <span id="search-modal-title" class="badge badge-blue">站内搜索</span>
-        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：机场推荐、性价比、Clash、Mullvad、AI 节点..." autocomplete="off">
+        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：微风网络、飞猫云、IEPL、性价比、Clash..." autocomplete="off">
         <button id="close-search-btn" class="modal-close" type="button">关闭</button>
       </div>
       <div id="site-search-results" class="modal-results"></div>
@@ -125,7 +125,7 @@
         <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span> <span aria-current="page">Android 使用教程</span></nav>
         <div class="card-meta" style="margin-top:12px;">
           <span class="badge badge-blue">平台实操教程</span>
-          <span>发布与核验日期：2026-12-03</span>
+          <span>更新日期：2026-12-03</span>
         </div>
         <h1>Android 使用教程：客户端选型、电池优化与常驻连接</h1>
         <p class="lead">安卓系统允许自由安装客户端并支持精细的“分应用代理”，但各厂商定制系统的后台杀进程策略是影响连接稳定性的最大变量。</p>
@@ -135,7 +135,7 @@
       <article class="article-body">
         
         <h2 id="install">一、安全安装与权限说明</h2>
-        <p>商业 VPN 可通过 Google Play 或官方 GitHub/官网下载签名 APK；开源代理客户端同样优先从项目官方 Release 获取。首次开启连接时，系统会弹出“网络连接请求（VPN 图标钥匙）”授权提示，必须允许才能建立虚拟隧道。</p>
+        <p>支持 VLESS / Trojan / Shadowsocks / Hysteria2 的安卓开源客户端主要包括 Clash Meta for Android（如 FlClash 等兼容 Mihomo 内核工具）与 v2rayNG。首次开启连接时，系统会弹出“网络连接请求（VPN 图标钥匙）”授权提示，必须允许才能建立虚拟隧道。</p>
         <h2 id="battery">二、防止熄屏断连的关键设置</h2>
         <ol>
           <li>在系统设置 → 应用管理中，找到你的代理客户端。</li>
@@ -152,16 +152,16 @@
     <div class="sidebar-box">
       <h3>相关专题与工具</h3>
       <ul class="sidebar-links">
-        <li><a href="../../glossary/proxy-protocols-ss-trojan-vless-wireguard/index.html">协议解析：WireGuard / SS / Trojan</a></li><li><a href="../../glossary/split-tunneling-routing-rules/index.html">规则分流与全局模式区别</a></li><li><a href="../../recommend/beginner/index.html">新手推荐专题</a></li>
+        <li><a href="../../glossary/proxy-protocols-ss-trojan-vless-wireguard/index.html">协议解析：SS / Trojan / VLESS</a></li><li><a href="../../glossary/split-tunneling-routing-rules/index.html">规则分流与全局模式区别</a></li><li><a href="../../recommend/beginner/index.html">新手推荐专题</a></li>
       </ul>
     </div>
     <div class="sidebar-box">
       <h3>最近核验与更新</h3>
       <ul class="sidebar-links">
-        <li><a href="../../ranking/overall/index.html">综合排行榜（2026-12-03）</a></li>
+        <li><a href="../../ranking/overall/index.html">14 家综合排行榜（2026-12-03）</a></li>
+        <li><a href="../../ranking/value/index.html">性价比每 GB 单价榜</a></li>
         <li><a href="../../compare/index.html">2–4 家同屏对比工具</a></li>
-        <li><a href="../../blog/how-to-choose-cost-effective-airport/index.html">性价比单价核算指南</a></li>
-        <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+        <li><a href="../../editorial-policy/index.html">编辑政策与推广披露</a></li>
       </ul>
     </div>
   </aside>
@@ -173,7 +173,7 @@
       <div class="footer-grid">
         <div>
           <h3>节点观察 · jichangcn.click</h3>
-          <p>专注中文用户的跨境网络工具、机场节点概念解析、商业 VPN 官方资料核验与客户端配置指南。我们坚持区分“官方公开资料”与“尚未核实项目”，不虚构任何测速数据。</p>
+          <p>专注中文用户的机场推荐、VPN 节点科普、14 家主流机场套餐单价对比与跨平台客户端教程。我们坚持区分“已收录资料”与“尚未核实实测项”，不虚构任何测速跑分。</p>
         </div>
         <div>
           <h3>核心导航</h3>
@@ -189,7 +189,7 @@
         <div>
           <h3>资料与文章</h3>
           <ul>
-            <li><a href="../../airport/index.html">服务商资料库</a></li>
+            <li><a href="../../airport/index.html">14 家机场资料库</a></li>
             <li><a href="../../review/index.html">独立资料评测</a></li>
             <li><a href="../../blog/index.html">选型与避坑指南</a></li>
             <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
@@ -199,7 +199,7 @@
           <h3>站点规范与信任</h3>
           <ul>
             <li><a href="../../about/index.html">关于我们</a></li>
-            <li><a href="../../editorial-policy/index.html">编辑政策与评分依据</a></li>
+            <li><a href="../../editorial-policy/index.html">编辑政策与推广披露</a></li>
             <li><a href="../../contact/index.html">联系方式</a></li>
             <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
             <li><a href="../../disclaimer/index.html">免责声明</a></li>

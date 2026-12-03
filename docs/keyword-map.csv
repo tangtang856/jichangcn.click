@@ -1,30 +1,20 @@
 Keyword,Intent,Target URL,Page Type,Priority,Title,H1
-机场推荐,Commercial / Navigational,https://jichangcn.click/,Homepage Pillar,P0,2026 中文机场推荐与 VPN 节点选择指南 | 节点观察,2026 中文机场推荐与 VPN 节点选择指南：透明评测与避坑参考
-性价比机场,Commercial Investigation,https://jichangcn.click/recommend/budget/,Topic Pillar,P0,性价比机场与低预算方案怎么选（2026） | 节点观察,低预算与性价比机场推荐：单价核算与避坑标准
-梯子推荐,Informational / Commercial,https://jichangcn.click/recommend/beginner/,Topic Pillar,P0,新手梯子推荐与入门方案选择指南 | 节点观察,新手入门梯子推荐：低门槛协议与客户端选择指南
-vpn推荐,Commercial Investigation,https://jichangcn.click/ranking/overall/,Ranking Page,P0,2026 VPN 与机场综合排行榜（透明评分标准） | 节点观察,2026 VPN 与机场综合排行榜：已核验维度对比
-vpn机场,Informational / Navigational,https://jichangcn.click/recommend/,Recommend Hub,P0,按需求选择 VPN 与机场方案专题中心 | 节点观察,按使用场景选择机场与 VPN 方案
+机场推荐,Commercial / Navigational,https://jichangcn.click/,Homepage Pillar,P0,2026 中文机场推荐与 VPN 节点选择指南：14家机场套餐对比与避坑 | 节点观察,2026 中文机场推荐与 VPN 节点选择指南：14 家机场价格对比与避坑参考
+性价比机场,Commercial Investigation,https://jichangcn.click/recommend/budget/,Topic Pillar,P0,性价比机场与低预算方案怎么选（2026） | 节点观察,低预算与性价比机场推荐：每 GB 单价核算与避坑标准
+梯子推荐,Informational / Commercial,https://jichangcn.click/recommend/beginner/,Topic Pillar,P0,新手梯子推荐与入门方案选择指南 | 节点观察,新手入门梯子推荐：低门槛月付协议与客户端选择指南
+vpn推荐,Commercial Investigation,https://jichangcn.click/ranking/overall/,Ranking Page,P0,2026 机场与 VPN 节点综合排行榜（14家对比） | 节点观察,2026 机场与节点综合排行榜：14 家价格、流量与协议对比
+vpn机场,Informational / Navigational,https://jichangcn.click/recommend/,Recommend Hub,P0,按需求选择机场与 VPN 节点专题中心 | 节点观察,按使用场景选择机场与节点方案
 机场节点,Informational,https://jichangcn.click/glossary/iepl-iplc-vs-relay/,Glossary,P0,什么是机场节点中的 IEPL/IPLC 专线与中转线路？ | 节点观察,机场节点线路解析：IEPL/IPLC 专线与公网中转的区别
 vpn节点,Informational,https://jichangcn.click/blog/how-to-read-speed-test-metrics/,Selection Guide,P1,VPN 节点与机场测速指标怎么看：延迟、丢包与晚高峰带宽 | 节点观察,机场与 VPN 节点测速指标怎么看：别只盯着最高带宽
 vpn,Informational,https://jichangcn.click/glossary/proxy-protocols-ss-trojan-vless-wireguard/,Glossary,P1,VPN 与代理协议解析：WireGuard、Shadowsocks、Trojan 与 VLESS 区别 | 节点观察,主流 VPN 与代理协议解析：WireGuard、SS、Trojan 与 VLESS
-高端专线机场推荐,Commercial Investigation,https://jichangcn.click/recommend/premium/,Topic Pillar,P1,高端专线机场与高稳定性商业 VPN 选择指南 | 节点观察,高端专线与高隐私需求方案推荐
-高稳定性机场推荐,Commercial Investigation,https://jichangcn.click/recommend/stable/,Topic Pillar,P1,高稳定性机场与抗干扰 VPN 节点选择标准 | 节点观察,稳定优先：高可用 VPN 与节点抗干扰能力评估
-AI 专用机场节点,Commercial Investigation,https://jichangcn.click/recommend/ai/,Topic Pillar,P1,ChatGPT 与 Claude 可用节点怎么选：纯净 IP 与地区要求 | 节点观察,AI 服务节点选择指南：降低风控与降智风险
-流媒体解锁机场,Commercial Investigation,https://jichangcn.click/recommend/streaming/,Topic Pillar,P1,Netflix 与流媒体解锁节点评估维度（含未核实说明） | 节点观察,流媒体节点选择指南：原生 IP、解锁机制与核验方法
-机场性价比排行,Commercial Investigation,https://jichangcn.click/ranking/value/,Ranking Page,P0,2026 性价比排行榜：按有效单价与透明条款评估 | 节点观察,性价比排行榜：月付成本、流量限制与折算公式
-低预算机场排行,Commercial Investigation,https://jichangcn.click/ranking/budget/,Ranking Page,P1,2026 低预算方案排行榜：百元级年付与月付门槛对比 | 节点观察,低预算方案排行榜：入门成本与免费额度对比
-稳定机场排行,Commercial Investigation,https://jichangcn.click/ranking/stable/,Ranking Page,P1,2026 稳定性评估排行榜：协议抗封锁与多节点冗余 | 节点观察,稳定性排行榜：连接可靠性、混淆协议与客户端支持
-机场对比工具,Commercial Investigation,https://jichangcn.click/compare/,Interactive Tool,P0,VPN 与机场横向对比工具：价格、协议、设备数与优缺点对照 | 节点观察,VPN 与机场方案横向对比工具（支持 2–4 家同屏对比）
-Mullvad VPN 资料,Transactional / Brand,https://jichangcn.click/airport/mullvad-vpn/,Brand Profile,P1,Mullvad VPN 资料档案：€5 固定月费、5 设备与 WireGuard | 节点观察,Mullvad VPN 基础资料与官方参数档案
-Proton VPN 资料,Transactional / Brand,https://jichangcn.click/airport/proton-vpn/,Brand Profile,P1,Proton VPN 资料档案：Stealth 抗审查协议与 10 设备限制 | 节点观察,Proton VPN 基础资料与官方参数档案
-Surfshark 资料,Transactional / Brand,https://jichangcn.click/airport/surfshark/,Brand Profile,P1,Surfshark VPN 资料档案：不限设备连接数与套餐结构 | 节点观察,Surfshark 基础资料与官方参数档案
-NordVPN 资料,Transactional / Brand,https://jichangcn.click/airport/nordvpn/,Brand Profile,P1,NordVPN 资料档案：NordLynx 协议、NordWhisper 与 10 设备 | 节点观察,NordVPN 基础资料与官方参数档案
-Windscribe 资料,Transactional / Brand,https://jichangcn.click/airport/windscribe/,Brand Profile,P1,Windscribe VPN 资料档案：10GB 免费额度与定制套餐 | 节点观察,Windscribe 基础资料与官方参数档案
-Mullvad VPN 评测,Review,https://jichangcn.click/review/mullvad-vpn/,Independent Review,P0,Mullvad VPN 独立评测：匿名账户与固定月费值不值得选？ | 节点观察,Mullvad VPN 深度资料评测：透明计费与协议安全分析
-Proton VPN 评测,Review,https://jichangcn.click/review/proton-vpn/,Independent Review,P0,Proton VPN 独立评测：Stealth 协议与长期续费注意事项 | 节点观察,Proton VPN 深度资料评测：瑞士隐私架构与套餐解析
-Surfshark 评测,Review,https://jichangcn.click/review/surfshark/,Independent Review,P1,Surfshark 独立评测：无限设备数与低价长约的真实成本 | 节点观察,Surfshark 深度资料评测：多设备共享与续费规则分析
-NordVPN 评测,Review,https://jichangcn.click/review/nordvpn/,Independent Review,P1,NordVPN 独立评测：NordLynx 性能架构与套餐梯度解析 | 节点观察,NordVPN 深度资料评测：协议体系与长期性价比分析
-Windscribe 评测,Review,https://jichangcn.click/review/windscribe/,Independent Review,P1,Windscribe 独立评测：免费 10GB 与 Build-A-Plan 灵活方案 | 节点观察,Windscribe 深度资料评测：轻量月付与定制节点评估
+高端专线机场推荐,Commercial Investigation,https://jichangcn.click/recommend/premium/,Topic Pillar,P1,高端 IEPL/IPLC 纯专线机场推荐与选择指南 | 节点观察,高端专线机场推荐：IEPL/IPLC 架构与高稳定性方案
+高稳定性机场推荐,Commercial Investigation,https://jichangcn.click/recommend/stable/,Topic Pillar,P1,高稳定性机场与抗干扰节点选择标准 | 节点观察,稳定优先：高可用专线机场与抗干扰能力评估
+AI 专用机场节点,Commercial Investigation,https://jichangcn.click/recommend/ai/,Topic Pillar,P1,ChatGPT 与 Claude 可用机场节点怎么选：纯净 IP 与地区要求 | 节点观察,AI 服务节点选择指南：降低风控与降智风险
+流媒体解锁机场,Commercial Investigation,https://jichangcn.click/recommend/streaming/,Topic Pillar,P1,Netflix 与流媒体解锁机场节点评估维度 | 节点观察,流媒体节点选择指南：原生 IP、解锁机制与核验方法
+机场性价比排行,Commercial Investigation,https://jichangcn.click/ranking/value/,Ranking Page,P0,2026 性价比机场排行榜：每 GB 成本排序（区分月付/年付/不限时） | 节点观察,性价比排行榜：月付成本、年付折算与不限时套餐单价对比
+低预算机场排行,Commercial Investigation,https://jichangcn.click/ranking/budget/,Ranking Page,P1,2026 低预算机场排行榜：4.9元至20元起步套餐对比 | 节点观察,低预算方案排行榜：入门月付门槛与年付折算对比
+稳定机场排行,Commercial Investigation,https://jichangcn.click/ranking/stable/,Ranking Page,P1,2026 稳定性机场排行榜：IEPL/IPLC 纯专线与优化中转对比 | 节点观察,稳定性排行榜：专线链路架构、协议与设备并发支持
+机场对比工具,Commercial Investigation,https://jichangcn.click/compare/,Interactive Tool,P0,14家机场横向对比工具：价格、流量、每GB单价与协议对照 | 节点观察,机场方案横向对比工具（14 家任选 2–4 家同屏对比）
 Windows 梯子教程,Tutorial,https://jichangcn.click/guides/windows/,Tutorial,P0,Windows 电脑机场节点与 VPN 客户端配置教程（新手完整版） | 节点观察,Windows 使用教程：客户端安装、订阅导入与分流设置
 Android 梯子教程,Tutorial,https://jichangcn.click/guides/android/,Tutorial,P0,Android 安卓手机 VPN 与机场节点配置教程 | 节点观察,Android 使用教程：客户端选型、电池优化与常驻连接
 iOS 梯子教程,Tutorial,https://jichangcn.click/guides/ios/,Tutorial,P0,iOS iPhone/iPad 外区客户端与 VPN 配置注意事项 | 节点观察,iOS 使用教程：App Store 地区准备与客户端配置要点
@@ -37,3 +27,31 @@ ChatGPT 节点要求,Selection Guide,https://jichangcn.click/blog/ai-node-requir
 流量倍率是什么,Glossary,https://jichangcn.click/glossary/traffic-multiplier/,Glossary,P1,机场流量倍率是什么意思？1x、2x、5x 节点如何折算流量 | 节点观察,流量倍率解析：为什么 100GB 套餐可能只够用 20GB？
 DNS 与 WebRTC 泄漏,Glossary,https://jichangcn.click/glossary/dns-leak-and-webrtc/,Glossary,P1,什么是 DNS 泄漏与 WebRTC 泄漏？原理与基础排查方法 | 节点观察,DNS 泄漏与 WebRTC 泄漏：跨境网络隐私自检基础
 规则分流与全局代理,Glossary,https://jichangcn.click/glossary/split-tunneling-routing-rules/,Glossary,P1,规则模式（Rule）与全局代理（Global）有什么区别？ | 节点观察,规则分流与全局模式解析：提升访问速度并减少流量消耗
+微风网络 Breezenet 资料,Transactional / Brand,https://jichangcn.click/airport/breezenet/,Brand Profile,P1,微风网络 Breezenet 资料档案：套餐价格、流量配额与协议参数 | 节点观察,微风网络 Breezenet 基础资料与套餐参数档案
+微风网络 Breezenet 评测,Review,https://jichangcn.click/review/breezenet/,Independent Review,P0,微风网络 Breezenet 评测（2026）：¥8起 200GB 套餐分析 | 节点观察,微风网络 Breezenet 深度资料评测：套餐性价比、线路架构与注意事项
+暮光网络 资料,Transactional / Brand,https://jichangcn.click/airport/muguang/,Brand Profile,P1,暮光网络 资料档案：套餐价格、流量配额与协议参数 | 节点观察,暮光网络 基础资料与套餐参数档案
+暮光网络 评测,Review,https://jichangcn.click/review/muguang/,Independent Review,P0,暮光网络 评测（2026）：¥20起 120GB 套餐分析 | 节点观察,暮光网络 深度资料评测：套餐性价比、线路架构与注意事项
+飞猫云 资料,Transactional / Brand,https://jichangcn.click/airport/feimaoyun/,Brand Profile,P1,飞猫云 资料档案：套餐价格、流量配额与协议参数 | 节点观察,飞猫云 基础资料与套餐参数档案
+飞猫云 评测,Review,https://jichangcn.click/review/feimaoyun/,Independent Review,P0,飞猫云 评测（2026）：¥7起 150GB 套餐分析 | 节点观察,飞猫云 深度资料评测：套餐性价比、线路架构与注意事项
+无忧 资料,Transactional / Brand,https://jichangcn.click/airport/wuyou/,Brand Profile,P1,无忧 资料档案：套餐价格、流量配额与协议参数 | 节点观察,无忧 基础资料与套餐参数档案
+无忧 评测,Review,https://jichangcn.click/review/wuyou/,Independent Review,P0,无忧 评测（2026）：¥19起 100GB 套餐分析 | 节点观察,无忧 深度资料评测：套餐性价比、线路架构与注意事项
+灵猫 资料,Transactional / Brand,https://jichangcn.click/airport/lingmao/,Brand Profile,P1,灵猫 资料档案：套餐价格、流量配额与协议参数 | 节点观察,灵猫 基础资料与套餐参数档案
+灵猫 评测,Review,https://jichangcn.click/review/lingmao/,Independent Review,P0,灵猫 评测（2026）：¥25起 150GB 套餐分析 | 节点观察,灵猫 深度资料评测：套餐性价比、线路架构与注意事项
+闪跃 FlashLeap 资料,Transactional / Brand,https://jichangcn.click/airport/flashleap/,Brand Profile,P1,闪跃 FlashLeap 资料档案：套餐价格、流量配额与协议参数 | 节点观察,闪跃 FlashLeap 基础资料与套餐参数档案
+闪跃 FlashLeap 评测,Review,https://jichangcn.click/review/flashleap/,Independent Review,P0,闪跃 FlashLeap 评测（2026）：¥24起 150GB 套餐分析 | 节点观察,闪跃 FlashLeap 深度资料评测：套餐性价比、线路架构与注意事项
+萤火虫（Firefly） 资料,Transactional / Brand,https://jichangcn.click/airport/firefly/,Brand Profile,P1,萤火虫（Firefly） 资料档案：套餐价格、流量配额与协议参数 | 节点观察,萤火虫（Firefly） 基础资料与套餐参数档案
+萤火虫（Firefly） 评测,Review,https://jichangcn.click/review/firefly/,Independent Review,P0,萤火虫（Firefly） 评测（2026）：¥8起 60GB 套餐分析 | 节点观察,萤火虫（Firefly） 深度资料评测：套餐性价比、线路架构与注意事项
+跨界 资料,Transactional / Brand,https://jichangcn.click/airport/kuajiecloud/,Brand Profile,P1,跨界 资料档案：套餐价格、流量配额与协议参数 | 节点观察,跨界 基础资料与套餐参数档案
+跨界 评测,Review,https://jichangcn.click/review/kuajiecloud/,Independent Review,P0,跨界 评测（2026）：¥20起 120GB 套餐分析 | 节点观察,跨界 深度资料评测：套餐性价比、线路架构与注意事项
+隐形人 资料,Transactional / Brand,https://jichangcn.click/airport/yinxingren/,Brand Profile,P1,隐形人 资料档案：套餐价格、流量配额与协议参数 | 节点观察,隐形人 基础资料与套餐参数档案
+隐形人 评测,Review,https://jichangcn.click/review/yinxingren/,Independent Review,P0,隐形人 评测（2026）：¥24起 144GB 套餐分析 | 节点观察,隐形人 深度资料评测：套餐性价比、线路架构与注意事项
+飞V 资料,Transactional / Brand,https://jichangcn.click/airport/feiv/,Brand Profile,P1,飞V 资料档案：套餐价格、流量配额与协议参数 | 节点观察,飞V 基础资料与套餐参数档案
+飞V 评测,Review,https://jichangcn.click/review/feiv/,Independent Review,P0,飞V 评测（2026）：¥4.9起 100GB 套餐分析 | 节点观察,飞V 深度资料评测：套餐性价比、线路架构与注意事项
+梯子云 LadderCloud 资料,Transactional / Brand,https://jichangcn.click/airport/laddercloud/,Brand Profile,P1,梯子云 LadderCloud 资料档案：套餐价格、流量配额与协议参数 | 节点观察,梯子云 LadderCloud 基础资料与套餐参数档案
+梯子云 LadderCloud 评测,Review,https://jichangcn.click/review/laddercloud/,Independent Review,P0,梯子云 LadderCloud 评测（2026）：¥25起 125GB 套餐分析 | 节点观察,梯子云 LadderCloud 深度资料评测：套餐性价比、线路架构与注意事项
+浪网 WaveNet 资料,Transactional / Brand,https://jichangcn.click/airport/wavenet/,Brand Profile,P1,浪网 WaveNet 资料档案：套餐价格、流量配额与协议参数 | 节点观察,浪网 WaveNet 基础资料与套餐参数档案
+浪网 WaveNet 评测,Review,https://jichangcn.click/review/wavenet/,Independent Review,P0,浪网 WaveNet 评测（2026）：¥30起 150GB 套餐分析 | 节点观察,浪网 WaveNet 深度资料评测：套餐性价比、线路架构与注意事项
+灵动云 资料,Transactional / Brand,https://jichangcn.click/airport/lingdongcloud/,Brand Profile,P1,灵动云 资料档案：套餐价格、流量配额与协议参数 | 节点观察,灵动云 基础资料与套餐参数档案
+灵动云 评测,Review,https://jichangcn.click/review/lingdongcloud/,Independent Review,P0,灵动云 评测（2026）：¥20起 100GB 套餐分析 | 节点观察,灵动云 深度资料评测：套餐性价比、线路架构与注意事项
+全球云 资料,Transactional / Brand,https://jichangcn.click/airport/quanqiuyun/,Brand Profile,P1,全球云 资料档案：套餐价格、流量配额与协议参数 | 节点观察,全球云 基础资料与套餐参数档案
+全球云 评测,Review,https://jichangcn.click/review/quanqiuyun/,Independent Review,P0,全球云 评测（2026）：¥20起 120GB 套餐分析 | 节点观察,全球云 深度资料评测：套餐性价比、线路架构与注意事项

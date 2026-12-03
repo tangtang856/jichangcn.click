@@ -25,6 +25,7 @@ for (const file of files) {
   const rel = path.relative(ROOT, file).replace(/\\/g, "/");
   const dir = path.dirname(file);
   const html = fs.readFileSync(file, "utf8");
+  let outboundInternalHtmlLinks = 0;
 
   const attrMatches = [...html.matchAll(/\b(?:href|src)=["']([^"']+)["']/gi)];
   for (const m of attrMatches) {
@@ -53,7 +54,18 @@ for (const file of files) {
     } else if (target.endsWith(".html") && inboundCounts.has(target)) {
       if (target !== path.resolve(file)) {
         inboundCounts.set(target, inboundCounts.get(target) + 1);
+        outboundInternalHtmlLinks++;
       }
+    }
+  }
+
+  // Enforce sequential next-article pager & strong internal linking on all detail pages
+  if (/^(?:blog|guides|review|airport|glossary|recommend|ranking)\/[^/]+\/index\.html$/.test(rel)) {
+    if (!html.includes('class="pager-nav"') || !html.includes('class="pager-btn is-next"')) {
+      errors.push(`[${rel}] Missing sequential prev/next pager (.pager-nav)`);
+    }
+    if (outboundInternalHtmlLinks < 5) {
+      errors.push(`[${rel}] Insufficient internal links (${outboundInternalHtmlLinks} < 5)`);
     }
   }
 }

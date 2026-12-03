@@ -21,6 +21,7 @@
 | JSON-LD Schema 语法校验 | `npm run audit` (`scripts/audit-seo.mjs`) | **PASS** | 188 个页面全部通过 `JSON.parse` 校验 |
 | Sitemap & Robots.txt 检查 | `npm run audit` (`scripts/audit-seo.mjs`) | **PASS** | `sitemap.xml` 排除 `404.html`，`robots.txt` 正确指向 `sitemap-index.xml` |
 | 相对路径规范与断链/孤岛检查 | `npm run check:links` (`scripts/check-links.mjs`) | **PASS** | 188 个页面全部使用标准相对路径，0 根绝对路径 `/`，0 失效内链，0 孤岛页面 |
+| 站内内链密度与上下篇跳转检查 | `npm run check:links` (`scripts/check-links.mjs`) | **PASS** | 全部详情页（100 篇博客、30 篇教程、14 家评测/档案、专题/榜单/百科）均配备 `pager-nav` 上下篇导航（含 `is-next` 下一篇直达）、关联推荐与 ≥5 条站内出链 |
 | 内容完整度、重复正文与未核实字段校验 | `npm run validate` (`scripts/validate-content.mjs`) | **PASS** | 14 家品牌库字段齐全且实测项明确标注“尚未核实”；188 个 HTML 页面无空白或重复正文 |
 | IndexNow 本地 Key 与增量演练 | `npm run indexnow -- --changed --dry-run` | **PASS** | 本地校验 `8f4e2a9c7b1d4e6f903a5c8e1b2d7f4a.txt` 成功，正确预览 187 个变更 URL 负载 |
 

@@ -118,9 +118,13 @@
       <div class="page-header">
         <div class="container">
           <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span> <span aria-current="page">Fake-IP 与 Redir-Host 两种 DNS 解析模式配置与排障对比</span></nav>
-          <div class="card-meta" style="margin-top:10px;"><span class="badge badge-blue">规则分流</span><span>教程 #21 · 更新 2026-12-03</span></div>
+          <div class="card-meta" style="margin-top:10px;"><span class="badge badge-blue">规则分流</span><span>教程 #21 / 30 · 更新 2026-12-03</span></div>
           <h1>Fake-IP 与 Redir-Host 两种 DNS 解析模式配置与排障对比</h1>
           <p class="lead">在 Clash/Mihomo 设置里经常看到 Enhanced Mode 选项：Fake-IP 和 Redir-Host。理解它们能帮你解决绝大部分“连上了但网页转圈半天”的 DNS 卡顿。</p>
+          <div class="quick-next-bar">
+            <span>下一篇教程：</span>
+            <a href="../subscription-auto-update/index.html">订阅链接无法更新或拉取失败的 6 步排查与修复教程 →</a>
+          </div>
         </div>
       </div>
       <div class="container guide-rail-layout">
@@ -134,6 +138,7 @@
             <li><a href="../index.html">← 返回全部 30 篇教程</a></li>
             <li><a href="../../ranking/overall/index.html">14 家机场排行榜</a></li>
             <li><a href="../../compare/index.html">2–4 家同屏对比</a></li>
+            <li><a href="../../blog/index.html">100 篇选型文章</a></li>
           </ul>
         </aside>
         <article class="article-body">
@@ -145,11 +150,27 @@
       </ul>
       <h2 id="fix">二、Fake-IP 常见问题处理</h2>
       <p>关闭代理后如果某些软件仍缓存着 <code>198.18.x.x</code> 导致无法访问，重启对应软件或刷新系统 DNS 缓存即可立即恢复。</p>
-          <hr style="border:none;border-top:1px solid var(--border);margin:26px 0 18px;">
-          <div class="grid-2">
-            <a class="card" href="../tun-vs-system-proxy/index.html"><small style="color:var(--ink-muted);">← 上一篇教程</small><strong>系统代理（System Proxy）与 TUN 虚拟网卡模式实操切换指南</strong></a>
-            <a class="card" href="../subscription-auto-update/index.html"><small style="color:var(--ink-muted);">下一篇教程 →</small><strong>订阅链接无法更新或拉取失败的 6 步排查与修复教程</strong></a>
-          </div>
+          
+  <div class="related-box">
+    <h3>相关专题、协议百科与教程推荐</h3>
+    <div class="related-tags">
+      <a class="related-tag" href="../../recommend/beginner/index.html">新手入门梯子专题</a><a class="related-tag" href="../../ranking/overall/index.html">14 家综合排行榜</a><a class="related-tag" href="../../guides/clash-rules/index.html">Clash 分流规则总览</a><a class="related-tag" href="../../glossary/proxy-protocols-ss-trojan-vless-wireguard/index.html">百科：主流代理协议对比</a><a class="related-tag" href="../../glossary/split-tunneling-routing-rules/index.html">百科：Rule 与 Global 区别</a><a class="related-tag" href="../../blog/why-nodes-timeout-suddenly/index.html">节点突然全部超时排查</a><a class="related-tag" href="../../guides/clash-rules/index.html">Clash / Mihomo 分流规则教程</a><a class="related-tag" href="../../guides/chrome-switchyomega/index.html">Chrome / Edge 浏览器配合本地端口实现精细域名分流教程</a>
+    </div>
+  </div>
+          
+  <nav class="pager-nav" aria-label="上下篇跳转导航">
+    <a class="pager-btn" href="../../guides/tun-vs-system-proxy/index.html">
+      <small>← 上一篇教程</small>
+      <strong>系统代理（System Proxy）与 TUN 虚拟网卡模式实操切换指南</strong>
+    </a>
+    <a class="pager-btn is-hub" href="../../guides/index.html">
+      <span>全部 30 篇教程</span>
+    </a>
+    <a class="pager-btn is-next" href="../../guides/subscription-auto-update/index.html">
+      <small>下一篇教程 →</small>
+      <strong>订阅链接无法更新或拉取失败的 6 步排查与修复教程</strong>
+    </a>
+  </nav>
         </article>
       </div>
   </main>

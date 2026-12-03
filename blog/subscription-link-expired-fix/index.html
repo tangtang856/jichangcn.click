@@ -116,7 +116,7 @@
   <main id="main-content">
     
       <div class="page-header">
-        <div class="container" style="max-width:840px;">
+        <div class="container">
           <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../blog/index.html">博客文章</a> <span aria-hidden="true">/</span> <span aria-current="page">客户端更新订阅提示 Failed 或 403/404 怎么办？排查流程整理</span></nav>
           <div class="card-meta" style="margin-top:10px;">
             <span class="badge badge-blue">故障与防坑</span>
@@ -125,9 +125,13 @@
           </div>
           <h1>客户端更新订阅提示 Failed 或 403/404 怎么办？排查流程整理</h1>
           <p class="lead">报错代码其实直接告诉你故障出在哪一环，看懂状态码就不用盲目重装软件。</p>
+          <div class="quick-next-bar">
+            <span>下一篇：</span>
+            <a href="../high-latency-but-fast-download/index.html">为什么测速延迟高达 200ms 看视频却不卡，有时延迟 20ms 却打不开网页 →</a>
+          </div>
         </div>
       </div>
-      <div class="editorial-single">
+      <div class="container article-layout">
         <article class="article-body">
           
         <h2>一、常见报错代码对照表</h2>
@@ -136,17 +140,50 @@
           <li><strong>HTTP 404：</strong>订阅域名迁移或 URL 末尾少复制了字符。</li>
           <li><strong>Timeout / Connection Reset：</strong>老节点断了却开着“通过代理更新订阅”，先关掉代理开关再点更新。</li>
         </ul>
-          <hr style="border:none;border-top:1px solid var(--border);margin:26px 0 18px;">
-          <div class="callout callout-info">
-            <div class="callout-title">延伸比价与工具入口</div>
-            <p style="margin-bottom:0;">查看 <a href="../../ranking/overall/index.html">14 家综合排行榜</a> · <a href="../../ranking/value/index.html">性价比单价榜</a> · <a href="../../compare/index.html">2–4 家同屏对比工具</a> · <a href="../../guides/index.html">30 篇教程</a></p>
-          </div>
-          <div class="grid-3" style="margin-top:18px;">
-            <a class="card" href="../why-nodes-timeout-suddenly/index.html"><small style="color:var(--ink-muted);">← 上一篇</small><strong>机场节点突然全部显示 Timeout 超时？最常见的 5 个原因与自救顺序</strong></a>
-            <a class="card" href="../high-latency-but-fast-download/index.html"><small style="color:var(--ink-muted);">下一篇 →</small><strong>为什么测速延迟高达 200ms 看视频却不卡，有时延迟 20ms 却打不开网页</strong></a>
-            <a class="card" href="../how-to-test-local-isp-compatibility/index.html"><small style="color:var(--ink-muted);">延伸阅读</small><strong>购买新机场后第一个 24 小时，应该怎样科学验证自己家宽带的真实表现？</strong></a>
-          </div>
+          
+  <div class="related-box">
+    <h3>相关专题、榜单与关联阅读</h3>
+    <div class="related-tags">
+      <a class="related-tag" href="../../recommend/beginner/index.html">新手入门梯子专题</a><a class="related-tag" href="../../guides/subscription-auto-update/index.html">订阅更新失败 6 步排查</a><a class="related-tag" href="../../guides/system-time-sync-tls/index.html">系统时间校时修复教程</a><a class="related-tag" href="../../glossary/dns-leak-and-webrtc/index.html">DNS 与 WebRTC 泄漏防护</a><a class="related-tag" href="../../blog/avoid-exit-scam-checklist/index.html">买前必看</a><a class="related-tag" href="../../blog/why-nodes-timeout-suddenly/index.html">机场节点突然全部显示 Timeout 超时？最常见的 5 个原因与自救顺序</a>
+    </div>
+  </div>
+          
+  <nav class="pager-nav" aria-label="上下篇跳转导航">
+    <a class="pager-btn" href="../../blog/why-nodes-timeout-suddenly/index.html">
+      <small>← 上一篇文章</small>
+      <strong>机场节点突然全部显示 Timeout 超时？最常见的 5 个原因与自救顺序</strong>
+    </a>
+    <a class="pager-btn is-hub" href="../../blog/index.html">
+      <span>全部 100 篇文章</span>
+    </a>
+    <a class="pager-btn is-next" href="../../blog/high-latency-but-fast-download/index.html">
+      <small>下一篇文章 →</small>
+      <strong>为什么测速延迟高达 200ms 看视频却不卡，有时延迟 20ms 却打不开网页</strong>
+    </a>
+  </nav>
         </article>
+        <aside class="sidebar" aria-label="文章导航侧边栏">
+          <div class="sidebar-box" style="border-top:3px solid var(--primary);">
+            <h3>继续阅读下一篇</h3>
+            <p style="font-size:0.88rem;margin-bottom:10px;"><strong>为什么测速延迟高达 200ms 看视频却不卡，有时延迟 20ms 却打不开网页</strong></p>
+            <a class="btn btn-primary" style="width:100%;" href="../high-latency-but-fast-download/index.html">跳转下一篇 →</a>
+          </div>
+          <div class="sidebar-box">
+            <h3>同专题文章（故障与防坑）</h3>
+            <ul class="sidebar-links">
+              <li><a href="../avoid-exit-scam-checklist/index.html">买前必看</a></li><li><a href="../why-nodes-timeout-suddenly/index.html">机场节点突然全部显示 Timeout 超时？最常见的 5 个原因与自救顺序</a></li><li><a href="../chatgpt-something-went-wrong-fix/index.html">打开 ChatGPT 报错 Something went wrong 或 1020 错误码的排查步骤</a></li><li><a href="../windows-proxy-leftover-no-internet/index.html">关掉代理软件后电脑彻底断网？一分钟清理 Windows 残留系统代理</a></li><li><a href="../mobile-hotspot-sharing-proxy/index.html">手机开热点给电脑或平板，为什么对方设备不走手机上的代理隧道？</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-box">
+            <h3>核心工具与榜单</h3>
+            <ul class="sidebar-links">
+              <li><a href="../../ranking/overall/index.html">14 家综合排行榜</a></li>
+              <li><a href="../../ranking/value/index.html">每 GB 性价比榜</a></li>
+              <li><a href="../../compare/index.html">2–4 家同屏对比工具</a></li>
+              <li><a href="../../guides/index.html">30 篇客户端教程</a></li>
+            </ul>
+          </div>
+        </aside>
       </div>
   </main>
   <footer class="site-footer">

@@ -116,7 +116,7 @@
   <main id="main-content">
     
       <div class="page-header">
-        <div class="container" style="max-width:840px;">
+        <div class="container">
           <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../blog/index.html">博客文章</a> <span aria-hidden="true">/</span> <span aria-current="page">后台听海外播客与 Spotify 音乐如何避免频繁切换节点中断播放</span></nav>
           <div class="card-meta" style="margin-top:10px;">
             <span class="badge badge-blue">应用场景</span>
@@ -125,24 +125,61 @@
           </div>
           <h1>后台听海外播客与 Spotify 音乐如何避免频繁切换节点中断播放</h1>
           <p class="lead">音频流媒体对带宽要求很低（不到 1Mbps），最影响体验的是进电梯切基站或手机锁屏 10 分钟后代理客户端被系统杀掉。</p>
+          <div class="quick-next-bar">
+            <span>下一篇：</span>
+            <a href="../cloud-storage-onedrive-gdrive-sync/index.html">用代理同步 Google Drive 或 Dropbox 大文件时怎样不浪费高倍率流量 →</a>
+          </div>
         </div>
       </div>
-      <div class="editorial-single">
+      <div class="container article-layout">
         <article class="article-body">
           
         <h2>一、移动端防中断设置</h2>
         <p>iOS 端在 Shadowrocket/Stash 开启“按需连接（Connect On Demand）”；Android 端务必关闭客户端电池优化并锁定后台卡片，同时把音频 App 规则固定在单一低延迟稳定节点，不要频繁切地区。</p>
-          <hr style="border:none;border-top:1px solid var(--border);margin:26px 0 18px;">
-          <div class="callout callout-info">
-            <div class="callout-title">延伸比价与工具入口</div>
-            <p style="margin-bottom:0;">查看 <a href="../../ranking/overall/index.html">14 家综合排行榜</a> · <a href="../../ranking/value/index.html">性价比单价榜</a> · <a href="../../compare/index.html">2–4 家同屏对比工具</a> · <a href="../../guides/index.html">30 篇教程</a></p>
-          </div>
-          <div class="grid-3" style="margin-top:18px;">
-            <a class="card" href="../travel-abroad-vs-domestic-use/index.html"><small style="color:var(--ink-muted);">← 上一篇</small><strong>出国差旅与国内使用跨境网络的需求差异</strong></a>
-            <a class="card" href="../cloud-storage-onedrive-gdrive-sync/index.html"><small style="color:var(--ink-muted);">下一篇 →</small><strong>用代理同步 Google Drive 或 Dropbox 大文件时怎样不浪费高倍率流量</strong></a>
-            <a class="card" href="../wuyou-vs-muguang/index.html"><small style="color:var(--ink-muted);">延伸阅读</small><strong>无忧 vs 暮光网络</strong></a>
-          </div>
+          
+  <div class="related-box">
+    <h3>相关专题、榜单与关联阅读</h3>
+    <div class="related-tags">
+      <a class="related-tag" href="../../recommend/ai/index.html">AI 服务专用节点专题</a><a class="related-tag" href="../../recommend/streaming/index.html">流媒体 4K 解锁专题</a><a class="related-tag" href="../../guides/chatgpt-client-routing/index.html">AI 固定地区策略组教程</a><a class="related-tag" href="../../guides/clash-rules/index.html">Clash 规则分流教程</a><a class="related-tag" href="../../blog/ai-node-requirements-chatgpt-claude/index.html">AI 工具节点要求解析</a><a class="related-tag" href="../../blog/claude-account-ban-prevention/index.html">使用 Claude 时如何配置稳定节点，减少触发账号审核概率</a>
+    </div>
+  </div>
+          
+  <nav class="pager-nav" aria-label="上下篇跳转导航">
+    <a class="pager-btn" href="../../blog/travel-abroad-vs-domestic-use/index.html">
+      <small>← 上一篇文章</small>
+      <strong>出国差旅与国内使用跨境网络的需求差异</strong>
+    </a>
+    <a class="pager-btn is-hub" href="../../blog/index.html">
+      <span>全部 100 篇文章</span>
+    </a>
+    <a class="pager-btn is-next" href="../../blog/cloud-storage-onedrive-gdrive-sync/index.html">
+      <small>下一篇文章 →</small>
+      <strong>用代理同步 Google Drive 或 Dropbox 大文件时怎样不浪费高倍率流量</strong>
+    </a>
+  </nav>
         </article>
+        <aside class="sidebar" aria-label="文章导航侧边栏">
+          <div class="sidebar-box" style="border-top:3px solid var(--primary);">
+            <h3>继续阅读下一篇</h3>
+            <p style="font-size:0.88rem;margin-bottom:10px;"><strong>用代理同步 Google Drive 或 Dropbox 大文件时怎样不浪费高倍率流量</strong></p>
+            <a class="btn btn-primary" style="width:100%;" href="../cloud-storage-onedrive-gdrive-sync/index.html">跳转下一篇 →</a>
+          </div>
+          <div class="sidebar-box">
+            <h3>同专题文章（应用场景）</h3>
+            <ul class="sidebar-links">
+              <li><a href="../ai-node-requirements-chatgpt-claude/index.html">AI 工具节点要求解析</a></li><li><a href="../claude-account-ban-prevention/index.html">使用 Claude 时如何配置稳定节点，减少触发账号审核概率</a></li><li><a href="../gemini-midjourney-perplexity-nodes/index.html">Gemini、Midjourney 与 Perplexity 对节点地区与并发连接的要求</a></li><li><a href="../openai-api-developer-routing/index.html">开发者本地调用 OpenAI / Anthropic API 时的终端代理与节点固定策略</a></li><li><a href="../github-npm-docker-developer-speedup/index.html">程序员拉取 GitHub、Docker 镜像、npm 与 PyPI 依赖的高效分流方案</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-box">
+            <h3>核心工具与榜单</h3>
+            <ul class="sidebar-links">
+              <li><a href="../../ranking/overall/index.html">14 家综合排行榜</a></li>
+              <li><a href="../../ranking/value/index.html">每 GB 性价比榜</a></li>
+              <li><a href="../../compare/index.html">2–4 家同屏对比工具</a></li>
+              <li><a href="../../guides/index.html">30 篇客户端教程</a></li>
+            </ul>
+          </div>
+        </aside>
       </div>
   </main>
   <footer class="site-footer">

@@ -129,7 +129,11 @@
       </div>
       <div class="container wiki-grid">
         <article class="article-body">
-          <h2>一、套餐资费与流量配额</h2>
+          <h2>一、品牌概况与顺位定位</h2>
+          <p>灵猫处于中高端 IPLC 专线守门员位置（综合顺位 #5），起步 ¥25/月给到 150GB 流量（¥0.167/GB），兼顾了专线抗封锁韧性与充足流量池。它的最大特征在于重视「原生流媒体与主流 AI 工具落地适配」，适合对 IP 纯净度有要求、不想频繁切换备用机场的高频使用者。</p>
+          <p>灵猫同样基于纯正 IPLC 专线架构部署，支持 V2Ray 与 Shadowsocks 协议，覆盖香港、台湾、日本、新加坡、美国以及英国六大主力节点区。在参考测速档案中，香港延迟下探至 12 ms、台湾 16 ms、美国 115 ms，整体网络表现偏向低延迟与高可用导向。</p>
+
+          <h2>二、套餐资费明细与容量测算</h2>
           
   <div class="table-wrap">
     <table>
@@ -155,8 +159,18 @@
       </tbody>
     </table>
   </div>
+          
+    <div class="grid-3" style="margin:14px 0 12px;">
+      <div class="stat-pill"><small>入门档日均流量可用</small><strong>约 5.0 GB / 天</strong><span class="muted">按 30 天均摊（总 150 GB）</span></div>
+      <div class="stat-pill"><small>进阶档 1x 折算单价</small><strong>¥0.137 / GB</strong><span class="muted">旗舰大流量版（350 GB）</span></div>
+      <div class="stat-pill"><small>参考影音耐力估算</small><strong>约 68 小时 1080P</strong><span class="muted">进阶版约支持 54 小时 4K</span></div>
+    </div>
+    <p>从成本与配额阶梯来看，灵猫 的起步档（<strong>IPLC专线版 · ¥25 / 150GB</strong>，月付，带宽参考 500 Mbps）适合首次验证本地电信/联通/移动晚高峰路由质量；如果明确有跨区视频流媒体、Git 仓库高频拉取或多人/多设备共享需求，升级到 <strong>旗舰大流量版（¥48 / 350GB，带宽参考 1000 Mbps）</strong> 后每 GB 成本降至 <strong>¥0.137</strong>，端口并发上限同步放大。</p>
+    <div class="callout callout-info" style="margin-top:12px;"><p style="margin-bottom:0;"><strong>优惠说明：</strong>当前参考资料未收录常驻通用折扣码，购买长周期或活动套餐前请先在官方控制台核对限时立减政策。</p></div>
+  
 
-          <h2>二、各地区节点机房与参考测速</h2>
+          <h2>三、各地区节点机房与参考测速</h2>
+          <p>已收录节点大区：<strong>香港、台湾、日本、新加坡、美国、英国</strong>。下表记录各主力落地节点机房及公开参考延迟表现：</p>
           
   <div class="table-wrap">
     <table>
@@ -210,16 +224,84 @@
   </div>
   <p style="margin-top:8px;"><small>节点延迟与机房数据整理自参考档案（<code>jiediantuijian.shop</code>，2026-12-03 收录），本地实际速率因宽带与时段而异。</small></p>
 
-          <h2>三、适用人群与优缺点摘要</h2>
-          <p><strong>适合人群：</strong>150GB大基础流量与IPLC专线的强强联合。；看重线路稳定与晚高峰体验的日常用户；对延迟与专线质量要求较高的进阶用户。</p>
+          <h2>四、协议支持矩阵与多端教程指引</h2>
+          
+    <div class="table-wrap" style="margin:12px 0;">
+      <table>
+        <thead><tr><th>支持协议</th><th>核心技术特点</th><th>推荐客户端内核</th></tr></thead>
+        <tbody>
+          
+          <tr>
+            <td><strong>V2Ray</strong></td>
+            <td>经典 VMess/V2Ray 核心协议体系，节点配置通用性强，配合动态端口或 WebSocket+TLS 可保持稳定可用。</td>
+            <td>全系 Clash / Shadowrocket / V2Ray / OpenClash</td>
+          </tr>
+          <tr>
+            <td><strong>Shadowsocks</strong></td>
+            <td>协议开销极小、加解密 CPU 占用低，非常适合老旧路由器（OpenClash / PassWall）或低功耗移动挂机。</td>
+            <td>全系 Clash / Shadowrocket / V2Ray / OpenClash</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>设备并发与分流建议：</strong>灵猫 标称支持 <strong>4-6台</strong> 同时在线。如果需要在路由器端为全家多台设备提供服务，建议通过 <a href="../../guides/openwrt-openclash/index.html">OpenWrt OpenClash 路由器教程</a> 集中汇流（仅占用单一主出口，避免单设备多次重复计数），并参考 <a href="../../guides/clash-rules/index.html">Clash 规则分流教程</a> 开启 <code>Rule</code> 模式让国内网盘、B 站、微信直连，以免白白耗费套餐流量。</p>
+    <ul>
+      <li><strong>多平台官方客户端直达教程：</strong><a href="../../guides/windows-clash-verge-rev/index.html">Windows (Clash Verge Rev)</a> · <a href="../../guides/macos-clash-verge-rev/index.html">macOS 客户端配置</a> · <a href="../../guides/ios-shadowrocket/index.html">iOS (Shadowrocket 小火箭)</a> · <a href="../../guides/android-v2rayng/index.html">Android (v2rayNG)</a></li>
+    </ul>
+  
+
+          <h2>五、适用人群、优缺点与邻近对比</h2>
+          <p><strong>适用人群：</strong>150GB大基础流量与IPLC专线的强强联合。；看重线路稳定与晚高峰体验的日常用户；对延迟与专线质量要求较高的进阶用户。</p>
           <p><strong>主要优点：</strong></p>
           <ul><li>纯正IPLC专线，延迟低且抗GFW封锁</li><li>150GB充足月度可用流量</li><li>原生流媒体与AI工具解锁支持</li></ul>
           <p><strong>注意事项：</strong></p>
           <ul><li>月付门槛处于专线常规区间（25元）</li></ul>
+          <p><strong>AI 与流媒体边界：</strong>参考资料标注支持：ChatGPT、Claude 3.5 Sonnet、Gemini；本站实机解锁率：尚未核实（建议先月付测试）；参考资料标注支持：Netflix、Disney+、YouTube 4K；本站实机解锁率：尚未核实（实时解锁随平台风控变化）。</p>
+          
+    <p>选型前建议把 <strong>灵猫</strong> 放进与站内邻近顺位机场的同屏维度里对照：从线路性质、入门价格、每 GB 单价与香港参考延迟四个硬指标直接权衡取舍，或前往 <a href="../../compare/index.html">2–4 家交互对比台</a> 自由勾选任意品牌细算。</p>
+    <div class="table-wrap" style="margin:12px 0;">
+      <table>
+        <thead><tr><th>品牌（全站顺位）</th><th>线路架构</th><th>起步套餐</th><th>1x 单价</th><th>香港延迟参考</th><th>深度跳转</th></tr></thead>
+        <tbody>
+      <tr style="background:rgba(37,99,235,0.06);">
+        <td><strong>#5 灵猫</strong> <span class="badge badge-blue">当前评测</span></td>
+        <td>IPLC</td>
+        <td class="num"><strong>¥25</strong> / 150GB</td>
+        <td class="num">¥0.167/GB</td>
+        <td class="num">12 ms</td>
+        <td>当前页面</td>
+      </tr>
+      <tr>
+        <td><strong>#6 闪跃</strong></td>
+        <td>IPLC纯专线</td>
+        <td class="num"><strong>¥24</strong> / 150GB</td>
+        <td class="num">¥0.16/GB</td>
+        <td class="num">11 ms</td>
+        <td><a href="../../review/flashleap/index.html">看评测</a> · <a href="../../airport/flashleap/index.html">看档案</a></td>
+      </tr>
+      <tr>
+        <td><strong>#7 萤火虫Firefly</strong></td>
+        <td>优质线路</td>
+        <td class="num"><strong>¥8</strong> / 60GB</td>
+        <td class="num">¥0.133/GB</td>
+        <td class="num">19 ms</td>
+        <td><a href="../../review/firefly/index.html">看评测</a> · <a href="../../airport/firefly/index.html">看档案</a></td>
+      </tr>
+      <tr>
+        <td><strong>#4 无忧</strong></td>
+        <td>IPLC</td>
+        <td class="num"><strong>¥19</strong> / 100GB</td>
+        <td class="num">¥0.19/GB</td>
+        <td class="num">14 ms</td>
+        <td><a href="../../review/wuyou/index.html">看评测</a> · <a href="../../airport/wuyou/index.html">看档案</a></td>
+      </tr></tbody>
+      </table>
+    </div>
+  
 
-          <h2>四、数据来源与下一步</h2>
+          <h2>六、数据源口径与下一步操作</h2>
           <ul><li>参考资料提取自 jiediantuijian.shop（2026-12-03 收录）</li><li>具体套餐价格、倍率与优惠码有效性以服务商官方页面实时结账为准</li></ul>
-          <p>继续阅读：<a href="../../review/lingmao/index.html">查看 灵猫完整深度评测</a> · <a href="../../compare/index.html">进入横向对比工具</a></p>
+          <p>继续阅读：<a href="../../review/lingmao/index.html">查看 灵猫 完整深度评测长文</a> · <a href="../../compare/index.html">进入多品牌横向对比工具</a></p>
           
   <div class="related-box">
     <h3>更多选型与使用入口</h3>
@@ -245,11 +327,13 @@
         <aside class="wiki-infobox" aria-label="参数信息栏">
           <h3 style="margin-bottom:12px;">灵猫 · 核心档案</h3>
           <ul class="spec-list">
+            <li><span class="spec-label">全站综合顺位</span><span class="spec-val num">#5 / 14</span></li>
             <li><span class="spec-label">线路架构</span><span class="spec-val">IPLC</span></li>
             <li><span class="spec-label">起步月费</span><span class="spec-val num">¥25 / 150GB</span></li>
             <li><span class="spec-label">1x 参考单价</span><span class="spec-val num">¥0.167 / GB</span></li>
             <li><span class="spec-label">并发设备数</span><span class="spec-val">4-6台</span></li>
             <li><span class="spec-label">支持协议</span><span class="spec-val">V2Ray / Shadowsocks</span></li>
+            <li><span class="spec-label">专属优惠码</span><span class="spec-val">暂无常驻码</span></li>
             <li><span class="spec-label">香港参考延迟</span><span class="spec-val num">12 ms</span></li>
             <li><span class="spec-label">日本参考延迟</span><span class="spec-val num">33 ms</span></li>
             <li><span class="spec-label">美国参考延迟</span><span class="spec-val num">115 ms</span></li>

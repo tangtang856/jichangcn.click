@@ -112,7 +112,7 @@
     <div class="modal-panel">
       <div class="modal-head">
         <span id="search-modal-title" class="badge badge-blue">站内搜索</span>
-        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：微风网络、飞猫云、IEPL、性价比、Clash..." autocomplete="off">
+        <input id="site-search-input" class="modal-input" type="search" placeholder="输入关键词：微风网络、飞猫云、隐形人、IEPL、性价比、Clash..." autocomplete="off">
         <button id="close-search-btn" class="modal-close" type="button">关闭</button>
       </div>
       <div id="site-search-results" class="modal-results"></div>
@@ -124,7 +124,7 @@
       <div class="container">
         <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../index.html">首页</a> <span aria-hidden="true">/</span> <a href="../../blog/index.html">博客文章</a> <span aria-hidden="true">/</span> <span aria-current="page">机场与 VPN 节点测速指标怎么看</span></nav>
         <div class="card-meta" style="margin-top:12px;">
-          <span class="badge badge-blue">选型指南</span>
+          <span class="badge badge-blue">指南 · 线路与地区</span>
           <span>更新日期：2026-12-03</span>
         </div>
         <h1>机场与 VPN 节点测速指标怎么看：别只盯着最高带宽</h1>
@@ -134,35 +134,38 @@
     <div class="container article-layout">
       <article class="article-body">
         
-        <h2 id="metrics">一、真正决定体感流畅度的 4 个指标</h2>
-        <ul>
-          <li><strong>真连接延迟（URL-Test）：</strong>相比单纯的 ICMP Ping（中转机可能欺骗延迟），客户端向目标 URL 发起实际握手请求的耗时更真实。</li>
-          <li><strong>丢包率（Packet Loss）：</strong>哪怕平均延迟只有 30ms，只要丢包率超过 3%–5%，网页加载和视频通话就会频繁卡顿重传。</li>
-          <li><strong>单线程速率（Single-Thread）：</strong>浏览器加载网页、流媒体起播大多依赖单线程或少连接吞吐，单线程稳在 30–50Mbps 比多线程虚高更有意义。</li>
-          <li><strong>测试时段（晚高峰 20:00–23:00）：</strong>跨境国际出口在晚间拥塞最严重，白天测速仅作连通性参考。</li>
-        </ul>
-        <h2 id="related">二、相关阅读</h2>
-        <p>了解线路底层差异：<a href="../../glossary/iepl-iplc-vs-relay/index.html">IEPL/IPLC 专线与中转区别</a> · <a href="../../recommend/stable/index.html">高稳定性专题</a>。</p>
+      <h2 id="metrics">一、真正决定体感流畅度的 4 个指标</h2>
+      <ul>
+        <li><strong>真连接延迟（URL-Test）：</strong>相比单纯的 ICMP Ping，客户端向目标 URL 发起实际握手请求的耗时更真实。</li>
+        <li><strong>丢包率（Packet Loss）：</strong>哪怕平均延迟只有 30ms，只要丢包率超过 3%–5%，网页加载和视频通话就会频繁卡顿重传。</li>
+        <li><strong>单线程速率（Single-Thread）：</strong>浏览器加载网页、流媒体起播大多依赖单线程吞吐，单线程稳在 30–50Mbps 比多线程虚高更有意义。</li>
+        <li><strong>测试时段（晚高峰 20:00–23:00）：</strong>跨境国际出口在晚间拥塞最严重，白天测速仅作连通性参考。</li>
+      </ul>
+      <p>延伸阅读：<a href="../../glossary/iepl-iplc-vs-relay/index.html">IEPL/IPLC 专线与中转区别</a> · <a href="../../recommend/stable/index.html">高稳定性专题</a>。</p>
+        <hr style="border:none;border-top:1px solid var(--border);margin:28px 0 20px;">
+        <div class="callout callout-info" style="margin-bottom:0;">
+          <div class="callout-title">延伸对比与实操入口</div>
+          <p style="margin-bottom:0;">查看 <a href="../../ranking/overall/index.html">14 家机场综合排行榜</a> · <a href="../../compare/index.html">2–4 家横向对比工具</a> · <a href="../../guides/index.html">30 篇客户端教程</a> · <a href="../../blog/index.html">100 篇选型文章</a></p>
+        </div>
       </article>
-      
-  <aside class="sidebar" aria-label="侧边栏导航">
-    
-    <div class="sidebar-box">
-      <h3>相关专题与工具</h3>
-      <ul class="sidebar-links">
-        <li><a href="../../ranking/value/index.html">性价比排行榜</a></li><li><a href="../../recommend/budget/index.html">低预算推荐专题</a></li><li><a href="../../guides/index.html">客户端使用教程</a></li>
-      </ul>
-    </div>
-    <div class="sidebar-box">
-      <h3>最近核验与更新</h3>
-      <ul class="sidebar-links">
-        <li><a href="../../ranking/overall/index.html">14 家综合排行榜（2026-12-03）</a></li>
-        <li><a href="../../ranking/value/index.html">性价比每 GB 单价榜</a></li>
-        <li><a href="../../compare/index.html">2–4 家同屏对比工具</a></li>
-        <li><a href="../../editorial-policy/index.html">编辑政策与推广披露</a></li>
-      </ul>
-    </div>
-  </aside>
+      <aside class="sidebar" aria-label="侧边栏导航">
+        <div class="sidebar-box">
+          <h3>同系列相关阅读</h3>
+          <ul class="sidebar-links">
+            <li><a href="../../blog/monthly-vs-unlimited-time-plans/index.html">月付套餐 vs 不限时流量包</a></li><li><a href="../../blog/ai-node-requirements-chatgpt-claude/index.html">AI 工具节点要求解析</a></li><li><a href="../../blog/annual-discount-vs-monthly-risk/index.html">年付折算价格真香还是隐性风险？算清回本周期与停服概率</a></li><li><a href="../../blog/index.html">返回 100 篇文章列表</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-box">
+          <h3>核心选型入口</h3>
+          <ul class="sidebar-links">
+            <li><a href="../../ranking/value/index.html">性价比每 GB 排行榜</a></li>
+            <li><a href="../../ranking/budget/index.html">低预算入门排行榜</a></li>
+            <li><a href="../../recommend/budget/index.html">低预算与性价比专题</a></li>
+            <li><a href="../../recommend/premium/index.html">高端 IEPL/IPLC 专线专题</a></li>
+            <li><a href="../../compare/index.html">14 家同屏对比工具</a></li>
+          </ul>
+        </div>
+      </aside>
     </div>
   </main>
   
@@ -171,7 +174,7 @@
       <div class="footer-grid">
         <div>
           <h3>节点观察 · jichangcn.click</h3>
-          <p>专注中文用户的机场推荐、VPN 节点科普、14 家主流机场套餐单价对比与跨平台客户端教程。我们坚持区分“已收录资料”与“尚未核实实测项”，不虚构任何测速跑分。</p>
+          <p>专注中文用户的机场推荐、VPN 节点科普、14 家主流机场套餐单价对比、30 篇客户端教程与 100 篇选型排障文章。</p>
         </div>
         <div>
           <h3>核心导航</h3>
@@ -180,7 +183,7 @@
             <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
             <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
             <li><a href="../../compare/index.html">横向对比工具</a></li>
-            <li><a href="../../guides/index.html">客户端教程中心</a></li>
+            <li><a href="../../guides/index.html">客户端教程中心（30篇）</a></li>
             <li><a href="../../glossary/index.html">技术知识百科</a></li>
           </ul>
         </div>
@@ -189,7 +192,7 @@
           <ul>
             <li><a href="../../airport/index.html">14 家机场资料库</a></li>
             <li><a href="../../review/index.html">独立资料评测</a></li>
-            <li><a href="../../blog/index.html">选型与避坑指南</a></li>
+            <li><a href="../../blog/index.html">选型与避坑指南（100篇）</a></li>
             <li><a href="../../sitemap-index.xml">XML Sitemap</a></li>
           </ul>
         </div>

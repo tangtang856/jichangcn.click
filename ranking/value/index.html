@@ -176,11 +176,60 @@
         <a href="../../blog/index.html">博客文章</a>
       </nav>
       <div class="header-actions">
+        <button id="open-contact-btn" class="btn-contact" type="button" aria-haspopup="dialog" aria-controls="contact-modal" aria-label="打开联络我们弹窗">✉ 联络我们</button>
         <button id="open-search-btn" class="btn-search" type="button" aria-label="打开站内搜索">🔍 搜索</button>
         <button id="mobile-menu-btn" class="btn-menu" type="button" aria-expanded="false" aria-controls="main-nav">菜单</button>
       </div>
     </div>
   </header>
+  <div id="contact-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="modal-panel">
+      <div class="modal-head" style="justify-content:space-between;">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span id="contact-modal-title" class="badge badge-blue">官方联络渠道</span>
+          <strong style="font-size:0.98rem;color:var(--ink);">商务合作 · 品牌收录 · 信息勘误</strong>
+        </div>
+        <button id="close-contact-btn" class="modal-close" type="button">关闭</button>
+      </div>
+      <div class="contact-modal-body">
+        <p class="contact-intro">感谢访问 <strong>节点观察（jichangcn.click）</strong>。如您希望提交新机场评测收录、反馈套餐资费变动、商洽站点推广合作，或咨询客户端分流配置问题，欢迎通过以下官方指定通道与我们取得联系（通常 24 小时内响应）：</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div>
+              <div class="contact-card-head">
+                <span class="contact-card-title"><span class="contact-icon is-gmail" aria-hidden="true">M</span>Gmail 官方邮箱</span>
+                <span class="badge badge-blue">商务 / 资料投递</span>
+              </div>
+              <p class="contact-desc" style="margin-top:8px;">适合发送详细品牌参数表、套餐价格/节点勘误截图、广告合作提案及长文本咨询。</p>
+              <div style="margin-top:10px;"><code class="contact-handle">xintangtang888@gmail.com</code></div>
+            </div>
+            <div class="contact-card-actions">
+              <a class="btn btn-primary" href="mailto:xintangtang888@gmail.com?subject=%E8%8A%82%E7%82%B9%E8%A7%82%E5%AF%9F%E8%81%94%E7%BB%9C%E4%B8%8E%E5%90%88%E4%BD%9C%E5%92%A8%E8%AF%A2" rel="noopener noreferrer">发送 Gmail 邮件 ↗</a>
+              <button class="btn btn-secondary" type="button" data-copy-text="xintangtang888@gmail.com">复制邮箱</button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div>
+              <div class="contact-card-head">
+                <span class="contact-card-title"><span class="contact-icon is-tg" aria-hidden="true">TG</span>Telegram 即时联络</span>
+                <span class="badge badge-cyan">快速对接 / 在线沟通</span>
+              </div>
+              <p class="contact-desc" style="margin-top:8px;">适合高效沟通品牌收录排期、AFF 链接变更核验、限时优惠同步及紧急修正。</p>
+              <div style="margin-top:10px;"><code class="contact-handle">@xintangtang</code></div>
+            </div>
+            <div class="contact-card-actions">
+              <a class="btn btn-primary" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer nofollow">打开 Telegram ↗</a>
+              <button class="btn btn-secondary" type="button" data-copy-text="@xintangtang">复制 TG 账号</button>
+            </div>
+          </div>
+        </div>
+        <div class="contact-modal-foot">
+          <span>安全提示：请核对唯一官方联络账号，谨防任何第三方仿冒诈骗。</span>
+          <a href="../../contact/index.html">查看完整联络说明与合作规范 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
   <div id="search-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
     <div class="modal-panel">
       <div class="modal-head">

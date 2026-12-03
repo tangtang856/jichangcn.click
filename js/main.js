@@ -121,12 +121,84 @@
     });
   }
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && modal && modal.classList.contains("is-open")) {
-      closeModal();
+    if (e.key === "Escape") {
+      if (modal && modal.classList.contains("is-open")) closeModal();
+      closeContactModal();
     }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
       openModal();
     }
   });
+
+  // 4. Global Contact Modal & One-Click Copy
+  var contactBtn = document.getElementById("open-contact-btn");
+  var contactModal = document.getElementById("contact-modal");
+  var closeContactBtn = document.getElementById("close-contact-btn");
+
+  function openContactModal() {
+    if (!contactModal) return;
+    if (modal && modal.classList.contains("is-open")) closeModal();
+    contactModal.classList.add("is-open");
+    contactModal.setAttribute("aria-hidden", "false");
+  }
+
+  function closeContactModal() {
+    if (!contactModal) return;
+    contactModal.classList.remove("is-open");
+    contactModal.setAttribute("aria-hidden", "true");
+  }
+
+  if (contactBtn && contactModal) {
+    contactBtn.addEventListener("click", openContactModal);
+  }
+  if (closeContactBtn) {
+    closeContactBtn.addEventListener("click", closeContactModal);
+  }
+  if (contactModal) {
+    contactModal.addEventListener("click", function (e) {
+      if (e.target === contactModal) closeContactModal();
+    });
+  }
+
+  document.querySelectorAll("[data-copy-text]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var text = btn.getAttribute("data-copy-text") || "";
+      if (!text) return;
+      var origLabel = btn.getAttribute("data-orig-label") || btn.textContent;
+      btn.setAttribute("data-orig-label", origLabel);
+
+      function markCopied() {
+        btn.textContent = "已复制 ✓";
+        setTimeout(function () {
+          btn.textContent = origLabel;
+        }, 1800);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(markCopied).catch(function () {
+          fallbackCopy(text, markCopied);
+        });
+      } else {
+        fallbackCopy(text, markCopied);
+      }
+    });
+  });
+
+  function fallbackCopy(text, done) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand("copy");
+      done();
+    } catch (err) {
+      // Ignore if clipboard blocked
+    }
+    document.body.removeChild(ta);
+  }
 })();
